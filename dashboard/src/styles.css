@@ -130,8 +130,6 @@ html[data-theme="dark"] .stat-ink { background: var(--surface-2); border-color: 
 
 /* ---------- badges ---------- */
 .badge { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 750; padding: 3px 9px; border-radius: 999px; white-space: nowrap; line-height: 1.4; border: 1.5px solid transparent; }
-.b-notmet { color: var(--bad); background: var(--bad-soft); border-color: var(--bad); }
-.b-notmet::before { content: "✕"; font-size: 12px; }
 .b-met { color: var(--ok); background: var(--ok-soft); border-color: var(--ok); }
 .b-met::before { content: "✓"; font-size: 12px; }
 .b-obs { color: var(--ink); border-color: var(--ink); background: transparent; }
@@ -142,7 +140,6 @@ html[data-theme="dark"] .stat-ink { background: var(--surface-2); border-color: 
 .b-verify { background: var(--yellow); color: var(--on-yellow); }
 .b-top8 { background: var(--yellow); color: var(--on-yellow); font-size: 12px; padding: 1px 7px; }
 .b-tag { color: var(--muted); border-color: var(--line-strong); font-size: 12px; padding: 1px 7px; font-weight: 650; }
-.stat-yellow .b-notmet, .stat-ink .b-notmet { background: #fff; color: #B42318; border-color: #B42318; }
 
 /* ---------- callouts ---------- */
 .callout { border-radius: var(--r-md); padding: 14px 16px; border: 1px solid var(--line-strong); background: var(--surface); }
@@ -461,7 +458,6 @@ ul.lim li, ol.lim li { margin-bottom: 10px; line-height: 1.6; }
 .b-eda::before { background: var(--muted); border-radius: 2px; }
 .b-diag::before { background: transparent; border: 2px dotted var(--ink); width: 6px; height: 6px; }
 .b-sens, .b-diag { border-style: solid; }
-.b-notmet { font-size: 13px; min-height: 26px; padding: 2px 10px; border-width: 1px; }
 .b-top8, .b-tag { font-size: 12px; min-height: 24px; padding: 2px 9px; }
 .b-verify { font-size: 12px; }
 @media (max-width: 1180px) { .stat { min-height: 0; } }
@@ -513,12 +509,6 @@ ul.lim li, ol.lim li { margin-bottom: 10px; line-height: 1.6; }
   .masthead .role-line { flex-direction: column; align-items: flex-start; gap: 8px; }
 }
 
-/* "Not met": a calm status label, not a close button */
-.badge.b-notmet { border: 0; border-radius: 8px; background: var(--bad-soft); color: var(--bad); font-weight: 750; padding: 3px 10px 3px 8px; min-height: 26px; gap: 7px; }
-.badge.b-notmet::before { content: ""; font-size: 0; width: 10px; height: 10px; border-radius: 50%; border: 2px solid currentColor; box-sizing: border-box; background: linear-gradient(to right, currentColor 0 0) no-repeat 0 50% / 0 0; flex-shrink: 0; }
-.stat-yellow .badge.b-notmet, .stat-ink .badge.b-notmet { background: #fff; color: #B42318; border: 0; }
-html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft); color: var(--bad); }
-
 /* Dec 2026 list: list + sticky detail, then a full-width misses panel */
 @media (min-width: 1181px) {
   .sticky-col { position: sticky; top: 24px; align-self: start; }
@@ -535,10 +525,12 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
 .view-month b { color: var(--ink); font-weight: 800; }
 
 /* v4: "Not met" in the dashboard's own chip language (matches the content-kind chips) */
-.badge.b-notmet { background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 999px; font-weight: 800; padding: 4px 12px; min-height: 28px; gap: 8px; }
-.badge.b-notmet::before { content: ""; width: 8px; height: 8px; border-radius: 50%; border: 0; background: var(--bad); flex-shrink: 0; }
+.badge.b-notmet, .badge.b-status { background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 999px; font-weight: 800; padding: 4px 12px; min-height: 28px; gap: 8px; }
+.badge.b-notmet::before, .badge.b-status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; border: 0; background: var(--bad); flex-shrink: 0; }
 .stat-yellow .badge.b-notmet { background: #fff; color: #111; border-color: rgba(17,17,17,.25); }
 .stat-yellow .badge.b-notmet::before { background: #B42318; }
 .stat-ink .badge.b-notmet { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
 html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--surface); color: var(--ink); border-color: var(--line-strong); }
 .st-badge { display: block; margin: 8px 0 4px; }
+td .badge.b-status, .meta .badge.b-status { font-size: 12px; min-height: 24px; padding: 2px 10px; gap: 6px; }
+@media (max-width: 640px) { td .badge.b-status { white-space: normal; } td .badge.b-status::before { width: 7px; height: 7px; } }

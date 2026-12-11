@@ -369,7 +369,7 @@
       var r = rows.filter(function (x) { return x.province === p; })[0], e1 = E.B1[p], e2 = E.B2[p];
       $("#dmDetail").innerHTML =
         '<div class="panel-head"><h2 id="dm-det-h">Province detail</h2>' + kind.demo + "</div>" +
-        "<h3>" + esc(p) + '</h3><p class="small muted">' + mlong(M.target_month) + " demonstration · data through " + mlong(M.latest_month) + '</p><div class="meta"><span class="badge b-tag">' + esc(r.region) + "</span>" + (r.top8 ? '<span class="badge b-top8">Top 8</span>' : "") + (r.barmm ? '<span class="badge b-tag">BARMM</span>' : "") + (r.flat_run ? '<span class="badge b-tag">Long flat-run</span>' : "") + (r.never_caught ? '<span class="badge b-notmet" style="font-size:12px">Never caught in B1/B2</span>' : "") + "</div>" +
+        "<h3>" + esc(p) + '</h3><p class="small muted">' + mlong(M.target_month) + " demonstration · data through " + mlong(M.latest_month) + '</p><div class="meta"><span class="badge b-tag">' + esc(r.region) + "</span>" + (r.top8 ? '<span class="badge b-top8">Top 8</span>' : "") + (r.barmm ? '<span class="badge b-tag">BARMM</span>' : "") + (r.flat_run ? '<span class="badge b-tag">Long flat-run</span>' : "") + (r.never_caught ? '<span class="badge b-status">Never caught in B1/B2</span>' : "") + "</div>" +
         '<dl class="kv"><dt>Rank, December 2026 demonstration</dt><dd>' + r.rank + ' of 79</dd><dt>Ranking score (not a probability)</dt><dd>' + r.score.toFixed(4) + "</dd><dt>Extreme November change</dt><dd>" + (r.extreme ? "Yes" : "No") + "</dd><dt>Trailing-run feature</dt><dd>" + r.trail_run + "</dd></dl>" +
         '<div class="mini-bars" aria-label="Latest month-on-month changes"><div><b>' + pct(r.mom3) + "</b><span>Sep 2026</span></div><div><b>" + pct(r.mom2) + "</b><span>Oct 2026</span></div><div><b>" + pct(r.mom1) + "</b><span>Nov 2026</span></div></div>" +
         '<h3 style="margin-top:14px">Track record in the evaluation blocks</h3>' +
@@ -548,7 +548,7 @@
           src("chapters/scripts/outputs/stageC2_scoring.txt", "lines " + s.error_lines[0].line + "–" + s.error_lines[s.error_lines.length - 1].line) + "</section>";
       }).join("") + "</div>";
     var cols = [
-      { key: "p", label: "Province", fmt: function (r) { return "<b>" + esc(r.p) + "</b>" + (r.never ? ' <span class="badge b-notmet" style="font-size:12px">Never caught</span>' : ""); } },
+      { key: "p", label: "Province", fmt: function (r) { return "<b>" + esc(r.p) + "</b>" + (r.never ? ' <span class="badge b-status">Never caught</span>' : ""); } },
       { key: "pos", label: "Large rises", num: true, sortVal: function (r) { return -r.pos; } },
       { key: "caught", label: "Caught", num: true, sortVal: function (r) { return -r.caught; } },
       { key: "missed", label: "Missed", num: true, sortVal: function (r) { return -r.missed; } },
