@@ -37,7 +37,7 @@
   $("#roleLine").textContent = D.role;
   $("#footAttr").textContent = D.attribution + " Licence: " + D.licence + ".";
   var M = D.demo.meta;
-  $("#chipData").textContent = "Data through " + mlong(M.latest_month) + " · demo target " + mlong(M.target_month);
+  $("#chipData").innerHTML = "<div><dt>Data through</dt><dd>" + mlong(M.latest_month) + "</dd></div><div><dt>Demonstration target</dt><dd>" + mlong(M.target_month) + "</dd></div><div><dt>Provinces ranked</dt><dd>79</dd></div>";
 
   var ICON = {
     overview: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/></svg>',
@@ -317,7 +317,7 @@
         "</div>" +
         '<div class="status-grid">' +
           '<div class="st st-ink"><span class="st-k">What this is</span><b>Nonbinding demonstration</b><span>Made once with frozen settings and not evaluated. Not a deployment; it does not allocate rice or authorise a release.</span></div>' +
-          '<div class="st"><span class="st-k">Evaluation finding</span><b>Top-8 criterion not met ' + NOTMET + '</b><span>Not met in B1 or B2; both blocks descriptive only. Read the list with the error panel beside it.</span></div>' +
+          '<div class="st"><span class="st-k">Evaluation finding</span><b>Top-8 criterion not met ' + NOTMET + '</b><span>Not met in B1 or B2; both blocks descriptive only. Read the list with the past-misses panel below it.</span></div>' +
           '<div class="st"><span class="st-k">Unverified inputs</span><b>3 open checks</b><span>Duty rate in force on 1 Dec 2026 · policy flags in force · November 2026 revisions.</span></div>' +
           '<div class="st"><span class="st-k">Reading the scores</span><b>An order, not a probability</b><span>Ranks 8 and 9 differ by about 0.0001, so the top-8 cut-off is not meaningful at that level.</span></div>' +
         "</div>" +
@@ -349,19 +349,20 @@
           '<p class="panel-note">' + SCORE_NOTE + " Nov MoM % is each province's month-on-month price change in November 2026; the detail panel adds October and September. The extreme flag marks a November change that is extreme by the frozen median/MAD rule, in either direction. Select a row (click, or Enter when focused) for details.</p>" +
           src([D.demo.src, D.demo.src_meta, D.demo.src_md], "Region from the row nesting of " + D.raw.name) + attr() +
         "</section>" +
-        '<div class="stack">' +
+        '<div class="stack sticky-col">' +
           '<section class="panel detail" aria-labelledby="dm-det-h" id="dmDetail" tabindex="-1"></section>' +
-          '<section class="panel" aria-labelledby="dm-err"><div class="panel-head"><h2 id="dm-err">Where the list falls short</h2>' + kind.obs + "</div>" +
-            '<p class="small muted">Read this beside the list. Counts are from the observed evaluation blocks B1 and B2 (horizon 1, k = 8).</p>' +
-            '<h3 style="margin-top:12px">Never caught in either block</h3><ul class="pill-list">' + nc.filter(function (p) { return ["Guimaras", "Catanduanes", "Aurora", "Basilan", "Lanao del Sur", "Maguindanao", "Tawi-Tawi"].indexOf(p) >= 0; }).map(function (p) { return '<li class="hot">' + esc(p) + "</li>"; }).join("") + "</ul>" +
-            '<p class="small muted" style="margin-top:6px">The four BARMM provinces, Guimaras, Catanduanes and Aurora were among the largest rises in some months but were never caught. In total ' + nc.length + ' provinces had at least one large rise and were never caught. Across both blocks the most missed were: ' + esc(D.most_missed_both) + ".</p>" +
-            '<h3 style="margin-top:14px">Months with no hit in the top 8</h3><ul class="pill-list"><li>' + mlong(b1.no_hit[0]) + " (B1)</li><li>" + mlong(b2.no_hit[0]) + " (B2)</li></ul>" +
-            '<h3 style="margin-top:14px">Months the model lost to a baseline</h3><p class="small"><b>B1</b></p><ul class="small" style="margin:2px 0 6px;padding-left:18px">' + lostList(b1) + '</ul><p class="small"><b>B2</b></p><ul class="small" style="margin:2px 0;padding-left:18px">' + lostList(b2) + "</ul>" +
-            '<div id="dmErrTable" style="margin-top:12px"></div>' +
-            src(["chapters/scripts/outputs/stageC2_errors_by_province_B1_primary_h1.csv", "chapters/scripts/outputs/stageC2_errors_by_province_B2_primary_h1.csv", "chapters/scripts/outputs/stageC2_months_B1_h1.csv", "chapters/scripts/outputs/stageC2_months_B2_h1.csv", "chapters/scripts/outputs/stageC4_derived.txt"]) +
-          "</section>" +
         "</div>" +
-      "</div>";
+      "</div>" +
+          '<section class="panel misses" aria-labelledby="dm-err" style="margin-top:24px"><div class="panel-head"><h2 id="dm-err">Past misses to read alongside the list</h2>' + kind.obs + "</div>" +
+            '<p class="small muted">Where the same model missed in the observed evaluation blocks B1 and B2 (horizon 1, k = 8). Read these with the list above.</p>' +
+            '<div class="miss-grid"><div class="miss-col">' +
+            '<h3>Never caught in either block</h3><ul class="pill-list">' + nc.filter(function (p) { return ["Guimaras", "Catanduanes", "Aurora", "Basilan", "Lanao del Sur", "Maguindanao", "Tawi-Tawi"].indexOf(p) >= 0; }).map(function (p) { return '<li class="hot">' + esc(p) + "</li>"; }).join("") + "</ul>" +
+            '<p class="small muted" style="margin-top:6px">The four BARMM provinces, Guimaras, Catanduanes and Aurora were among the largest rises in some months but were never caught. In total ' + nc.length + ' provinces had at least one large rise and were never caught. Across both blocks the most missed were: ' + esc(D.most_missed_both) + ".</p>" +
+            '<h3 style="margin-top:20px">Months with no hit in the top 8</h3><ul class="pill-list"><li>' + mlong(b1.no_hit[0]) + " (B1)</li><li>" + mlong(b2.no_hit[0]) + " (B2)</li></ul>" +
+            '<h3 style="margin-top:20px">Months the model lost to a baseline</h3><p class="small"><b>B1</b></p><ul class="small" style="margin:2px 0 6px;padding-left:18px">' + lostList(b1) + '</ul><p class="small"><b>B2</b></p><ul class="small" style="margin:2px 0;padding-left:18px">' + lostList(b2) + "</ul>" +
+            '</div><div class="miss-col"><div id="dmErrTable"></div></div></div>' +
+            src(["chapters/scripts/outputs/stageC2_errors_by_province_B1_primary_h1.csv", "chapters/scripts/outputs/stageC2_errors_by_province_B2_primary_h1.csv", "chapters/scripts/outputs/stageC2_months_B1_h1.csv", "chapters/scripts/outputs/stageC2_months_B2_h1.csv", "chapters/scripts/outputs/stageC4_derived.txt"]) +
+          "</section>";
 
     var sel = rows[0].province;
     function detail(p) {

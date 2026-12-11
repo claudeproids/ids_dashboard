@@ -26,19 +26,19 @@
     <ul id="nav"></ul>
   </nav>
   <div class="shell">
-    <header class="topbar">
-      <div class="topbar-text">
-        <p class="eyebrow">Research dashboard · saved results only</p>
-        <p class="paper-title" id="paperTitle"></p>
-      </div>
-      <div class="topbar-actions">
-        <span class="chip chip-ink" id="chipData"></span>
+    <header class="masthead">
+      <div class="mh-top">
+        <p class="eyebrow"><span class="mh-dot" aria-hidden="true"></span>Research dashboard · saved results only</p>
         <button type="button" class="theme-toggle" id="themeToggle">
           <span class="tt-icon" aria-hidden="true"></span><span class="tt-label"></span>
         </button>
       </div>
+      <p class="paper-title" id="paperTitle"></p>
+      <div class="mh-bottom">
+        <dl class="mh-meta" id="chipData"></dl>
+        <p class="role-line" role="note"><span class="role-tag">Role</span><span id="roleLine"></span></p>
+      </div>
     </header>
-    <p class="role-line" role="note"><strong>Role:</strong> <span id="roleLine"></span></p>
     <main id="main" tabindex="-1"></main>
     <footer class="foot">
       <p id="footAttr"></p>
