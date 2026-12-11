@@ -42,7 +42,7 @@ The build stops with an `AssertionError` if:
 | View | Content kind | Main sources |
 |---|---|---|
 | Overview | Observed results (B1, B2), data description | `stageC2_scoring.txt`, `stageC2_months_*_h1.csv`, raw PSA file (national row) |
-| Dec 2026 list | Demonstration, not evaluated, with open [VERIFY] items | `chapters/prospective/ranking_2026-12_h1.{csv,json,md}`; error table from `stageC2_errors_by_province_*_primary_h1.csv`, `stageC4_derived.txt` |
+| Latest ranking (December 2026) | Demonstration, not evaluated, with open [VERIFY] items | `chapters/prospective/ranking_2026-12_h1.{csv,json,md}`; error table from `stageC2_errors_by_province_*_primary_h1.csv`, `stageC4_derived.txt` |
 | Evaluation | Observed (horizon 1) and sensitivity (horizon 2), diagnostic, exploratory | `stageC2_scoring.txt`, `stageC2_months_*`, `stageC2_kcurve_*`, `stageG_bootstrap_seed_check.txt`, `stageC2_task2_*_h1_primary.csv`, `stageC3_sensitivity.txt` |
 | Errors by province | Observed | `stageC2_errors_by_province_B1/B2_primary_h1.csv`, `stageC2_scoring.txt` |
 | Price data | Data description | raw PSA file (national row), `submission/build_scripts/table_eda.json`, `eda_stats.txt`, `stageC4_derived.txt` |
@@ -53,7 +53,7 @@ All output paths above are under `chapters/scripts/outputs/` unless stated. Ever
 ## Interactions
 
 - Theme toggle (light/dark). The first visit follows the system setting; a choice is remembered in `localStorage`.
-- Dec 2026 list: search, region filter (regions read from the row nesting of the PSA table), group filter (never caught, BARMM, long flat-run), "Top 8 only", "Extreme November change", sortable columns, row selection by click or Enter for a province detail panel.
+- Latest ranking: search, region filter (regions read from the row nesting of the PSA table), group filter (never caught, BARMM, long flat-run), "Top 8 only", "Extreme November change", sortable columns, row selection by click or Enter for a province detail panel.
 - Evaluation: block (B1/B2), horizon (1 primary / 2 sensitivity), list-size slider limited to the saved k = 8–37 curve, table views for charts.
 - Errors by province: block (B1 + B2, B1, B2), search, group filter, sortable columns.
 - Charts: hover, or focus and use the arrow keys (Home/End on line charts) to read values in a live text readout. Each chart has a text description and a table view or table next to it.

@@ -531,3 +531,5 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
   .miss-grid { grid-template-columns: minmax(0, 1fr); gap: var(--sp-3, 24px); }
   .miss-col + .miss-col { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: var(--sp-3, 24px); }
 }
+.view-month { margin: 8px 0 0; font-size: 18px; font-weight: 600; color: var(--muted); }
+.view-month b { color: var(--ink); font-weight: 800; }

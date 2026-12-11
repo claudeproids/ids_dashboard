@@ -548,6 +548,8 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
   .miss-grid { grid-template-columns: minmax(0, 1fr); gap: var(--sp-3, 24px); }
   .miss-col + .miss-col { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: var(--sp-3, 24px); }
 }
+.view-month { margin: 8px 0 0; font-size: 18px; font-weight: 600; color: var(--muted); }
+.view-month b { color: var(--ink); font-weight: 800; }
 
 </style>
 </head>
@@ -632,7 +634,7 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
   };
   var VIEWS = [
     { id: "overview", label: "Overview" },
-    { id: "demo", label: "Dec 2026 list" },
+    { id: "demo", label: "Latest ranking" },
     { id: "evaluation", label: "Evaluation" },
     { id: "provinces", label: "Errors by province" },
     { id: "prices", label: "Price data" },
@@ -871,7 +873,7 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
           "<dt>Precision@8</dt><dd style=\"text-align:left;font-weight:500\">Share of the 8 listed provinces that were among the month's 8 largest rises. A random list of 8 from 79 is expected to score 0.101.</dd>" +
           "<dt>Use</dt><dd style=\"text-align:left;font-weight:500\">A list for staff to look at first when reviewing release areas, checked against local knowledge. It does not decide, trigger or size any NFA release.</dd>" +
           "</dl>" +
-          '<div class="callout callout-ink" style="margin-top:14px"><h3>December 2026 list</h3><p>Target ' + mlong(M.target_month) + ", data through " + mlong(M.latest_month) + '. A one-month nonbinding demonstration made with frozen settings; not evaluated. Three inputs are unverified: the duty rate in force, the policy flags in force, and possible November revisions. <a href="#demo">Open the list</a>.</p></div>' +
+          '<div class="callout callout-ink" style="margin-top:14px"><h3>Latest ranking: ' + mlong(M.target_month) + '</h3><p>Target ' + mlong(M.target_month) + ", data through " + mlong(M.latest_month) + '. A one-month nonbinding demonstration made with frozen settings; not evaluated. Three inputs are unverified: the duty rate in force, the policy flags in force, and possible November revisions. <a href="#demo">Open the list</a>.</p></div>' +
         "</section></div>";
     lineChart($("#ovNat"), {
       labels: nat.map(function (x) { return x.m.slice(0, 4); }), series: [{ key: "model", values: nat.map(function (x) { return x.p; }) }],
@@ -890,7 +892,7 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
     var b1 = B.B1.h1, b2 = B.B2.h1;
     var lostList = function (s) { return ["last", "seasonal", "random"].map(function (k) { return "<li><b>" + esc(BASE_SHORT[k]) + ":</b> " + (s.lost[k].length ? s.lost[k].map(mlab).join(", ") : "none") + "</li>"; }).join(""); };
     main.innerHTML =
-      '<div class="page-head"><div><h1 id="view-title" tabindex="-1">December 2026 list</h1><p class="lede">All 79 provinces ordered by ranking score for the target month ' + mlong(M.target_month) + ", using data through " + mlong(M.latest_month) + ". This list was made once with frozen settings. It has not been evaluated, it is not a deployment, and it does not allocate rice or authorise any release.</p></div><div class=\"kinds\">" + kind.demo + "</div></div>" +
+      '<div class="page-head"><div><h1 id="view-title" tabindex="-1">Latest ranking</h1><p class="view-month"><b>' + mlong(M.target_month) + '</b> target month · demonstration</p><p class="lede">All 79 provinces ordered by ranking score for the target month ' + mlong(M.target_month) + ", using data through " + mlong(M.latest_month) + ". This list was made once with frozen settings. It has not been evaluated, it is not a deployment, and it does not allocate rice or authorise any release.</p></div><div class=\"kinds\">" + kind.demo + "</div></div>" +
       '<section class="panel status" aria-labelledby="dm-status"><div class="panel-head"><h2 id="dm-status">Status of this list</h2></div>' +
         '<div class="context-strip" role="list">' +
           '<span role="listitem"><b>Target month</b> ' + mlong(M.target_month) + "</span>" +
@@ -1232,7 +1234,7 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
       "<b>The later-block plan (B3) cannot run as written</b> and has not been run; the January 2027 list is blocked as coded."
     ];
     var OPEN = [
-      ["Dec 2026 list", "Duty rate in force on 1 December 2026; whether the food security emergency (R3) is still in force; November revisions between 1 and 9 December."],
+      ["Latest ranking", "Duty rate in force on 1 December 2026; whether the food security emergency (R3) is still in force; November revisions between 1 and 9 December."],
       ["Evaluation", "The k = 37 mapping to DC 07 is the researchers' interpretation, not an agency clarification."],
       ["List size", "NFA capacity, the minimum useful margin and the 95% level have no source [NO BASIS FOUND]."],
       ["Price data", "First release date of each month; revisions; how the two collection rounds are combined; Maguindanao row coverage; cause of Quirino's April 2026 rise."]
@@ -1253,7 +1255,7 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
           simpleTable(["Label", "Meaning", "Where"], [
             [kind.obs, "Pre-registered evaluation, scored once on 12 months per block", "Overview, Evaluation, Errors by province"],
             [kind.sens, "Horizon 2, other model families, sensitivity items; not the primary result", "Evaluation"],
-            [kind.demo, "December 2026 list made once with frozen settings; no outcome yet", "Dec 2026 list"],
+            [kind.demo, "December 2026 list made once with frozen settings; no outcome yet", "Latest ranking"],
             [kind.eda, "Description of the PSA price data; not a model output", "Overview, Price data"],
             [kind.diag, "Checks on the method (bootstrap seeds)", "Evaluation"],
             [kind.expl, "Task 2 counts, no intervals", "Evaluation"]], null, []) + "</section>" +
