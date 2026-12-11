@@ -1,0 +1,208 @@
+Stage C tune on REAL panel; shape (107, 79)
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+ASSERT OK: tune_full B1 h1: max target month used 2023-10 <= 2023-10
+ASSERT OK: tune B1 h1: max target month used 2023-10 <= 2023-10
+
+==== C1 tuning B1 h1: folds 2022-11..2023-10 (12 one-month folds, inside window)
+family         params                                 mean_prec@8  mean_AP
+logistic       {'C': 0.01}                            0.167       0.199
+logistic       {'C': 0.1}                             0.167       0.197
+logistic       {'C': 1.0}                             0.167       0.197
+logistic       {'C': 10.0}                            0.167       0.197
+tree           {'max_depth': 2, 'min_samples_leaf': 20} 0.198       0.145
+tree           {'max_depth': 2, 'min_samples_leaf': 50} 0.198       0.145
+tree           {'max_depth': 2, 'min_samples_leaf': 100} 0.198       0.145
+tree           {'max_depth': 3, 'min_samples_leaf': 20} 0.167       0.156
+tree           {'max_depth': 3, 'min_samples_leaf': 50} 0.156       0.157
+tree           {'max_depth': 3, 'min_samples_leaf': 100} 0.167       0.161
+tree           {'max_depth': 4, 'min_samples_leaf': 20} 0.177       0.159
+tree           {'max_depth': 4, 'min_samples_leaf': 50} 0.135       0.164
+tree           {'max_depth': 4, 'min_samples_leaf': 100} 0.167       0.163
+tree           {'max_depth': 6, 'min_samples_leaf': 20} 0.188       0.172
+tree           {'max_depth': 6, 'min_samples_leaf': 50} 0.177       0.167
+tree           {'max_depth': 6, 'min_samples_leaf': 100} 0.167       0.168
+knn            {'n_neighbors': 15, 'pca': None}       0.167       0.159
+knn            {'n_neighbors': 15, 'pca': 5}          0.083       0.123
+knn            {'n_neighbors': 31, 'pca': None}       0.177       0.169
+knn            {'n_neighbors': 31, 'pca': 5}          0.094       0.124
+knn            {'n_neighbors': 61, 'pca': None}       0.167       0.170
+knn            {'n_neighbors': 61, 'pca': 5}          0.146       0.155
+knn            {'n_neighbors': 121, 'pca': None}      0.146       0.183
+knn            {'n_neighbors': 121, 'pca': 5}         0.177       0.158
+naive_bayes    {}                                     0.094       0.176
+random_forest  {'max_depth': 3, 'min_samples_leaf': 20} 0.156       0.198
+random_forest  {'max_depth': 3, 'min_samples_leaf': 50} 0.156       0.200
+random_forest  {'max_depth': 6, 'min_samples_leaf': 20} 0.167       0.195
+random_forest  {'max_depth': 6, 'min_samples_leaf': 50} 0.167       0.199
+random_forest  {'max_depth': None, 'min_samples_leaf': 20} 0.156       0.199
+random_forest  {'max_depth': None, 'min_samples_leaf': 50} 0.156       0.191
+Best mean precision@8 (any setting): 0.198; band 1/k = 0.125
+SELECTED: logistic {'C': 0.01} mean precision@8 0.167, mean AP 0.199  (AP tie-break used)
+  best in family logistic: {'C': 0.01} 0.167 / AP 0.199; fold SD 0.154
+  best in family naive_bayes: {} 0.094 / AP 0.176; fold SD 0.094
+  best in family tree: {'max_depth': 2, 'min_samples_leaf': 20} 0.198 / AP 0.145; fold SD 0.113
+  best in family knn: {'n_neighbors': 31, 'pca': None} 0.177 / AP 0.169; fold SD 0.084
+  best in family random_forest: {'max_depth': 6, 'min_samples_leaf': 50} 0.167 / AP 0.199; fold SD 0.171
+  Reliability (validation folds, selected setting; not calibrated, description only):
+    predicted [0.00,0.05): n=49, mean predicted 0.039, observed 0.041
+    predicted [0.05,0.10): n=481, mean predicted 0.079, observed 0.079
+    predicted [0.10,0.20): n=374, mean predicted 0.125, observed 0.136
+    predicted [0.20,0.40): n=43, mean predicted 0.253, observed 0.093
+    predicted [0.40,1.00): n=1, mean predicted 0.416, observed 1.000
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+ASSERT OK: tune_full B1 h2: max target month used 2023-10 <= 2023-10
+ASSERT OK: tune B1 h2: max target month used 2023-10 <= 2023-10
+
+==== C1 tuning B1 h2: folds 2022-11..2023-10 (12 one-month folds, inside window)
+family         params                                 mean_prec@8  mean_AP
+logistic       {'C': 0.01}                            0.156       0.202
+logistic       {'C': 0.1}                             0.135       0.194
+logistic       {'C': 1.0}                             0.135       0.194
+logistic       {'C': 10.0}                            0.135       0.195
+tree           {'max_depth': 2, 'min_samples_leaf': 20} 0.146       0.133
+tree           {'max_depth': 2, 'min_samples_leaf': 50} 0.135       0.142
+tree           {'max_depth': 2, 'min_samples_leaf': 100} 0.135       0.142
+tree           {'max_depth': 3, 'min_samples_leaf': 20} 0.125       0.134
+tree           {'max_depth': 3, 'min_samples_leaf': 50} 0.115       0.148
+tree           {'max_depth': 3, 'min_samples_leaf': 100} 0.104       0.144
+tree           {'max_depth': 4, 'min_samples_leaf': 20} 0.135       0.150
+tree           {'max_depth': 4, 'min_samples_leaf': 50} 0.188       0.167
+tree           {'max_depth': 4, 'min_samples_leaf': 100} 0.156       0.151
+tree           {'max_depth': 6, 'min_samples_leaf': 20} 0.198       0.180
+tree           {'max_depth': 6, 'min_samples_leaf': 50} 0.219       0.177
+tree           {'max_depth': 6, 'min_samples_leaf': 100} 0.156       0.146
+knn            {'n_neighbors': 15, 'pca': None}       0.115       0.152
+knn            {'n_neighbors': 15, 'pca': 5}          0.062       0.129
+knn            {'n_neighbors': 31, 'pca': None}       0.135       0.158
+knn            {'n_neighbors': 31, 'pca': 5}          0.104       0.139
+knn            {'n_neighbors': 61, 'pca': None}       0.135       0.158
+knn            {'n_neighbors': 61, 'pca': 5}          0.135       0.166
+knn            {'n_neighbors': 121, 'pca': None}      0.125       0.166
+knn            {'n_neighbors': 121, 'pca': 5}         0.167       0.158
+naive_bayes    {}                                     0.104       0.159
+random_forest  {'max_depth': 3, 'min_samples_leaf': 20} 0.156       0.193
+random_forest  {'max_depth': 3, 'min_samples_leaf': 50} 0.135       0.192
+random_forest  {'max_depth': 6, 'min_samples_leaf': 20} 0.146       0.199
+random_forest  {'max_depth': 6, 'min_samples_leaf': 50} 0.156       0.200
+random_forest  {'max_depth': None, 'min_samples_leaf': 20} 0.146       0.201
+random_forest  {'max_depth': None, 'min_samples_leaf': 50} 0.135       0.195
+Best mean precision@8 (any setting): 0.219; band 1/k = 0.125
+SELECTED: logistic {'C': 0.01} mean precision@8 0.156, mean AP 0.202
+  best in family logistic: {'C': 0.01} 0.156 / AP 0.202; fold SD 0.170
+  best in family naive_bayes: {} 0.104 / AP 0.159; fold SD 0.090
+  best in family tree: {'max_depth': 6, 'min_samples_leaf': 50} 0.219 / AP 0.177; fold SD 0.108
+  best in family knn: {'n_neighbors': 121, 'pca': 5} 0.167 / AP 0.158; fold SD 0.134
+  best in family random_forest: {'max_depth': 6, 'min_samples_leaf': 50} 0.156 / AP 0.200; fold SD 0.132
+  Reliability (validation folds, selected setting; not calibrated, description only):
+    predicted [0.00,0.05): n=42, mean predicted 0.041, observed 0.048
+    predicted [0.05,0.10): n=483, mean predicted 0.079, observed 0.085
+    predicted [0.10,0.20): n=415, mean predicted 0.124, observed 0.123
+    predicted [0.20,0.40): n=8, mean predicted 0.233, observed 0.250
+ASSERT OK: train_view B2: max date 2025-10 <= window end 2025-10; no B2 month present
+ASSERT OK: tune_full B2 h1: max target month used 2025-10 <= 2025-10
+ASSERT OK: tune B2 h1: max target month used 2025-10 <= 2025-10
+
+==== C1 tuning B2 h1: folds 2024-11..2025-10 (12 one-month folds, inside window)
+family         params                                 mean_prec@8  mean_AP
+logistic       {'C': 0.01}                            0.156       0.196
+logistic       {'C': 0.1}                             0.156       0.192
+logistic       {'C': 1.0}                             0.156       0.192
+logistic       {'C': 10.0}                            0.156       0.192
+tree           {'max_depth': 2, 'min_samples_leaf': 20} 0.135       0.125
+tree           {'max_depth': 2, 'min_samples_leaf': 50} 0.146       0.126
+tree           {'max_depth': 2, 'min_samples_leaf': 100} 0.146       0.126
+tree           {'max_depth': 3, 'min_samples_leaf': 20} 0.104       0.144
+tree           {'max_depth': 3, 'min_samples_leaf': 50} 0.135       0.142
+tree           {'max_depth': 3, 'min_samples_leaf': 100} 0.156       0.144
+tree           {'max_depth': 4, 'min_samples_leaf': 20} 0.125       0.165
+tree           {'max_depth': 4, 'min_samples_leaf': 50} 0.115       0.152
+tree           {'max_depth': 4, 'min_samples_leaf': 100} 0.135       0.143
+tree           {'max_depth': 6, 'min_samples_leaf': 20} 0.094       0.163
+tree           {'max_depth': 6, 'min_samples_leaf': 50} 0.156       0.159
+tree           {'max_depth': 6, 'min_samples_leaf': 100} 0.115       0.144
+knn            {'n_neighbors': 15, 'pca': None}       0.167       0.150
+knn            {'n_neighbors': 15, 'pca': 5}          0.125       0.134
+knn            {'n_neighbors': 31, 'pca': None}       0.125       0.146
+knn            {'n_neighbors': 31, 'pca': 5}          0.073       0.141
+knn            {'n_neighbors': 61, 'pca': None}       0.135       0.129
+knn            {'n_neighbors': 61, 'pca': 5}          0.104       0.125
+knn            {'n_neighbors': 121, 'pca': None}      0.125       0.163
+knn            {'n_neighbors': 121, 'pca': 5}         0.115       0.140
+naive_bayes    {}                                     0.198       0.190
+random_forest  {'max_depth': 3, 'min_samples_leaf': 20} 0.177       0.200
+random_forest  {'max_depth': 3, 'min_samples_leaf': 50} 0.188       0.200
+random_forest  {'max_depth': 6, 'min_samples_leaf': 20} 0.167       0.222
+random_forest  {'max_depth': 6, 'min_samples_leaf': 50} 0.135       0.209
+random_forest  {'max_depth': None, 'min_samples_leaf': 20} 0.167       0.216
+random_forest  {'max_depth': None, 'min_samples_leaf': 50} 0.146       0.210
+Best mean precision@8 (any setting): 0.198; band 1/k = 0.125
+SELECTED: logistic {'C': 0.01} mean precision@8 0.156, mean AP 0.196  (AP tie-break used)
+  best in family logistic: {'C': 0.01} 0.156 / AP 0.196; fold SD 0.121
+  best in family naive_bayes: {} 0.198 / AP 0.190; fold SD 0.172
+  best in family tree: {'max_depth': 6, 'min_samples_leaf': 50} 0.156 / AP 0.159; fold SD 0.142
+  best in family knn: {'n_neighbors': 15, 'pca': None} 0.167 / AP 0.150; fold SD 0.097
+  best in family random_forest: {'max_depth': 3, 'min_samples_leaf': 50} 0.188 / AP 0.200; fold SD 0.155
+  Reliability (validation folds, selected setting; not calibrated, description only):
+    predicted [0.00,0.05): n=78, mean predicted 0.041, observed 0.038
+    predicted [0.05,0.10): n=397, mean predicted 0.078, observed 0.086
+    predicted [0.10,0.20): n=421, mean predicted 0.134, observed 0.124
+    predicted [0.20,0.40): n=51, mean predicted 0.239, observed 0.137
+    predicted [0.40,1.00): n=1, mean predicted 0.411, observed 0.000
+ASSERT OK: train_view B2: max date 2025-10 <= window end 2025-10; no B2 month present
+ASSERT OK: tune_full B2 h2: max target month used 2025-10 <= 2025-10
+ASSERT OK: tune B2 h2: max target month used 2025-10 <= 2025-10
+
+==== C1 tuning B2 h2: folds 2024-11..2025-10 (12 one-month folds, inside window)
+family         params                                 mean_prec@8  mean_AP
+logistic       {'C': 0.01}                            0.167       0.187
+logistic       {'C': 0.1}                             0.177       0.187
+logistic       {'C': 1.0}                             0.177       0.187
+logistic       {'C': 10.0}                            0.177       0.187
+tree           {'max_depth': 2, 'min_samples_leaf': 20} 0.135       0.123
+tree           {'max_depth': 2, 'min_samples_leaf': 50} 0.135       0.124
+tree           {'max_depth': 2, 'min_samples_leaf': 100} 0.135       0.124
+tree           {'max_depth': 3, 'min_samples_leaf': 20} 0.115       0.128
+tree           {'max_depth': 3, 'min_samples_leaf': 50} 0.094       0.122
+tree           {'max_depth': 3, 'min_samples_leaf': 100} 0.083       0.118
+tree           {'max_depth': 4, 'min_samples_leaf': 20} 0.146       0.148
+tree           {'max_depth': 4, 'min_samples_leaf': 50} 0.115       0.139
+tree           {'max_depth': 4, 'min_samples_leaf': 100} 0.094       0.127
+tree           {'max_depth': 6, 'min_samples_leaf': 20} 0.146       0.148
+tree           {'max_depth': 6, 'min_samples_leaf': 50} 0.094       0.132
+tree           {'max_depth': 6, 'min_samples_leaf': 100} 0.094       0.135
+knn            {'n_neighbors': 15, 'pca': None}       0.146       0.148
+knn            {'n_neighbors': 15, 'pca': 5}          0.125       0.127
+knn            {'n_neighbors': 31, 'pca': None}       0.125       0.150
+knn            {'n_neighbors': 31, 'pca': 5}          0.146       0.142
+knn            {'n_neighbors': 61, 'pca': None}       0.167       0.150
+knn            {'n_neighbors': 61, 'pca': 5}          0.125       0.135
+knn            {'n_neighbors': 121, 'pca': None}      0.167       0.162
+knn            {'n_neighbors': 121, 'pca': 5}         0.167       0.167
+naive_bayes    {}                                     0.167       0.180
+random_forest  {'max_depth': 3, 'min_samples_leaf': 20} 0.104       0.163
+random_forest  {'max_depth': 3, 'min_samples_leaf': 50} 0.115       0.154
+random_forest  {'max_depth': 6, 'min_samples_leaf': 20} 0.125       0.181
+random_forest  {'max_depth': 6, 'min_samples_leaf': 50} 0.094       0.154
+random_forest  {'max_depth': None, 'min_samples_leaf': 20} 0.135       0.182
+random_forest  {'max_depth': None, 'min_samples_leaf': 50} 0.104       0.157
+Best mean precision@8 (any setting): 0.177; band 1/k = 0.125
+SELECTED: logistic {'C': 10.0} mean precision@8 0.177, mean AP 0.187  (AP tie-break used)
+  best in family logistic: {'C': 10.0} 0.177 / AP 0.187; fold SD 0.135
+  best in family naive_bayes: {} 0.167 / AP 0.180; fold SD 0.097
+  best in family tree: {'max_depth': 6, 'min_samples_leaf': 20} 0.146 / AP 0.148; fold SD 0.104
+  best in family knn: {'n_neighbors': 121, 'pca': 5} 0.167 / AP 0.167; fold SD 0.123
+  best in family random_forest: {'max_depth': None, 'min_samples_leaf': 20} 0.135 / AP 0.182; fold SD 0.064
+  Reliability (validation folds, selected setting; not calibrated, description only):
+    predicted [0.00,0.05): n=111, mean predicted 0.039, observed 0.054
+    predicted [0.05,0.10): n=358, mean predicted 0.077, observed 0.106
+    predicted [0.10,0.20): n=417, mean predicted 0.136, observed 0.106
+    predicted [0.20,0.40): n=60, mean predicted 0.243, observed 0.117
+    predicted [0.40,1.00): n=2, mean predicted 0.428, observed 0.500
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+ASSERT OK: tune_full B1 h1: max target month used 2023-10 <= 2023-10
+Item 12 (six folds) B1 h1: selected logistic {'C': 0.01} (mean precision@8 0.167)
+ASSERT OK: train_view B2: max date 2025-10 <= window end 2025-10; no B2 month present
+ASSERT OK: tune_full B2 h1: max target month used 2025-10 <= 2025-10
+Item 12 (six folds) B2 h1: selected logistic {'C': 0.01} (mean precision@8 0.104)
+
+Masking assertions recorded: 16; runtime 580 s; rc=0

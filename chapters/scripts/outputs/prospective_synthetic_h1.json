@@ -1,0 +1,34 @@
+{
+ "tag": "synthetic",
+ "latest_month": "2026-11",
+ "target_month": "2026-12",
+ "horizon": 1,
+ "forecast_date_month": "2026-12",
+ "C": 0.01,
+ "train_target_months": "2019-02..2026-11",
+ "n_train_rows": 7426,
+ "features": [
+  "mom_l1",
+  "mom_l2",
+  "mom_l3",
+  "chg_3m",
+  "chg_12m",
+  "seasonal_same_month",
+  "price_gap",
+  "trail_run",
+  "extreme_flag",
+  "month_median_mom",
+  "moy_sin",
+  "moy_cos",
+  "R1_EO39_ceiling",
+  "R2_EO62_tariff",
+  "R3_emergency",
+  "R4_import_suspension",
+  "R5_EO105_mechanism"
+ ],
+ "flags_on": [
+  "R2_EO62_tariff",
+  "R3_emergency",
+  "R5_EO105_mechanism"
+ ]
+}

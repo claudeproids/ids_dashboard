@@ -1,0 +1,10 @@
+XLSX data rows: 357 | CSV data rows: 357
+XLSX columns match CSV columns (names and order): True
+XLSX non-data rows after header (footnotes etc.): 18
+same Geolocation x Commodity keys in same order: True
+
+regular-milled province rows: cells compared 9477, identical 9477, different 0
+
+all rows: cells compared 41769, identical 41769, different 0
+numeric province cells in both: 9085 max abs difference: 0.0
+XLSX text codes in province rows: {'..': 230, '.': 162}

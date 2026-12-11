@@ -1,0 +1,59 @@
+panel (107, 79) province-months 8453 MoM 8374
+missing prices 0
+
+== Price (PHP/kg), all province-months
+{'n': 8453, 'mean': np.float64(42.48505619306755), 'median': np.float64(41.35), 'sd': np.float64(5.579292624310394), 'min': np.float64(29.73), 'max': np.float64(61.97), 'q1': np.float64(38.13), 'q3': np.float64(46.42), 'skew': np.float64(0.5648598649688076), 'kurt': np.float64(-0.44012675842471083)}
+
+== Price by year
+2018 {'n': 948, 'mean': np.float64(42.94), 'median': np.float64(43.02), 'sd': np.float64(4.28), 'min': np.float64(29.9), 'max': np.float64(58.5), 'q1': np.float64(39.96), 'q3': np.float64(45.78), 'skew': np.float64(-0.01), 'kurt': np.float64(0.2)}
+2019 {'n': 948, 'mean': np.float64(40.75), 'median': np.float64(40.39), 'sd': np.float64(3.94), 'min': np.float64(31.05), 'max': np.float64(52.85), 'q1': np.float64(38.05), 'q3': np.float64(43.3), 'skew': np.float64(0.28), 'kurt': np.float64(-0.16)}
+2020 {'n': 948, 'mean': np.float64(38.63), 'median': np.float64(38.38), 'sd': np.float64(3.14), 'min': np.float64(31.62), 'max': np.float64(49.86), 'q1': np.float64(36.5), 'q3': np.float64(40.57), 'skew': np.float64(0.41), 'kurt': np.float64(0.06)}
+2021 {'n': 948, 'mean': np.float64(37.94), 'median': np.float64(37.67), 'sd': np.float64(2.58), 'min': np.float64(31.83), 'max': np.float64(45.69), 'q1': np.float64(36.28), 'q3': np.float64(39.31), 'skew': np.float64(0.64), 'kurt': np.float64(0.55)}
+2022 {'n': 948, 'mean': np.float64(38.8), 'median': np.float64(38.38), 'sd': np.float64(2.65), 'min': np.float64(32.9), 'max': np.float64(49.92), 'q1': np.float64(36.93), 'q3': np.float64(40.23), 'skew': np.float64(0.9), 'kurt': np.float64(1.03)}
+2023 {'n': 948, 'mean': np.float64(42.54), 'median': np.float64(41.6), 'sd': np.float64(4.42), 'min': np.float64(33.57), 'max': np.float64(58.29), 'q1': np.float64(39.12), 'q3': np.float64(45.44), 'skew': np.float64(0.72), 'kurt': np.float64(-0.08)}
+2024 {'n': 948, 'mean': np.float64(50.27), 'median': np.float64(50.4), 'sd': np.float64(3.34), 'min': np.float64(40.5), 'max': np.float64(60.29), 'q1': np.float64(47.93), 'q3': np.float64(52.56), 'skew': np.float64(-0.12), 'kurt': np.float64(0.01)}
+2025 {'n': 948, 'mean': np.float64(42.41), 'median': np.float64(42.02), 'sd': np.float64(4.71), 'min': np.float64(29.73), 'max': np.float64(56.78), 'q1': np.float64(39.08), 'q3': np.float64(45.64), 'skew': np.float64(0.19), 'kurt': np.float64(-0.15)}
+2026 {'n': 869, 'mean': np.float64(48.58), 'median': np.float64(48.83), 'sd': np.float64(4.71), 'min': np.float64(35.0), 'max': np.float64(61.97), 'q1': np.float64(45.74), 'q3': np.float64(51.72), 'skew': np.float64(-0.27), 'kurt': np.float64(0.1)}
+
+== MoM % all
+{'n': 8374, 'mean': np.float64(0.254), 'median': np.float64(0.0), 'sd': np.float64(3.442), 'min': np.float64(-21.048), 'max': np.float64(35.351), 'q1': np.float64(-1.15), 'q3': np.float64(1.191), 'skew': np.float64(1.508), 'kurt': np.float64(9.771)}
+share zero 0.1112 share >0 0.4479 share <0 0.4409
+share |MoM|<=1 0.4568 share >5 0.0654 share < -5 0.0386
+
+== MoM by year (changes dated by month t)
+2018 {'n': 869, 'mean': np.float64(0.836), 'median': np.float64(0.577), 'sd': np.float64(3.252), 'min': np.float64(-16.11), 'max': np.float64(16.496), 'q1': np.float64(0.0), 'q3': np.float64(1.96), 'skew': np.float64(-0.032), 'kurt': np.float64(4.227)} zero 0.153
+2019 {'n': 948, 'mean': np.float64(-1.058), 'median': np.float64(-0.654), 'sd': np.float64(1.803), 'min': np.float64(-11.07), 'max': np.float64(4.895), 'q1': np.float64(-1.776), 'q3': np.float64(0.0), 'skew': np.float64(-1.177), 'kurt': np.float64(3.371)} zero 0.173
+2020 {'n': 948, 'mean': np.float64(-0.028), 'median': np.float64(0.0), 'sd': np.float64(2.38), 'min': np.float64(-10.446), 'max': np.float64(24.021), 'q1': np.float64(-0.949), 'q3': np.float64(0.575), 'skew': np.float64(2.243), 'kurt': np.float64(18.248)} zero 0.213
+2021 {'n': 948, 'mean': np.float64(-0.052), 'median': np.float64(0.0), 'sd': np.float64(2.047), 'min': np.float64(-11.214), 'max': np.float64(14.632), 'q1': np.float64(-0.813), 'q3': np.float64(0.712), 'skew': np.float64(-0.141), 'kurt': np.float64(6.929)} zero 0.15
+2022 {'n': 948, 'mean': np.float64(0.344), 'median': np.float64(0.16), 'sd': np.float64(1.763), 'min': np.float64(-7.728), 'max': np.float64(18.238), 'q1': np.float64(-0.319), 'q3': np.float64(0.966), 'skew': np.float64(1.239), 'kurt': np.float64(13.195)} zero 0.143
+2023 {'n': 948, 'mean': np.float64(1.823), 'median': np.float64(0.838), 'sd': np.float64(4.864), 'min': np.float64(-21.048), 'max': np.float64(28.502), 'q1': np.float64(0.0), 'q3': np.float64(3.07), 'skew': np.float64(1.142), 'kurt': np.float64(6.461)} zero 0.08
+2024 {'n': 948, 'mean': np.float64(0.091), 'median': np.float64(-0.089), 'sd': np.float64(2.791), 'min': np.float64(-9.449), 'max': np.float64(26.95), 'q1': np.float64(-1.327), 'q3': np.float64(1.077), 'skew': np.float64(1.797), 'kurt': np.float64(12.436)} zero 0.031
+2025 {'n': 948, 'mean': np.float64(-1.401), 'median': np.float64(-1.241), 'sd': np.float64(3.549), 'min': np.float64(-15.915), 'max': np.float64(16.565), 'q1': np.float64(-3.228), 'q3': np.float64(0.282), 'skew': np.float64(0.281), 'kurt': np.float64(2.979)} zero 0.031
+2026 {'n': 869, 'mean': np.float64(1.921), 'median': np.float64(0.538), 'sd': np.float64(5.199), 'min': np.float64(-9.225), 'max': np.float64(35.351), 'q1': np.float64(-1.205), 'q3': np.float64(4.303), 'skew': np.float64(1.293), 'kurt': np.float64(3.001)} zero 0.023
+
+== cross-province median price: first 39.78 min 37.47 2021-02-01 max 51.88 2024-03-01 last 49.23
+cross-province spread p90-p10: mean 8.14 min 5.73 max 12.25 2026-04-01
+median MoM across provinces: top 5 months {Timestamp('2023-09-01 00:00:00'): 9.29, Timestamp('2026-04-01 00:00:00'): 8.61, Timestamp('2026-03-01 00:00:00'): 5.4, Timestamp('2026-02-01 00:00:00'): 4.96, Timestamp('2023-08-01 00:00:00'): 4.29}
+
+== MoM by calendar month (all years, all provinces)
+     mean  median    std  count
+m                              
+1   0.499   0.000  3.638    632
+2   0.547   0.000  3.330    711
+3   0.606   0.028  3.428    711
+4   1.075   0.208  4.445    711
+5  -0.225   0.000  2.700    711
+6  -0.245   0.000  2.178    711
+7  -0.208   0.000  2.314    711
+8   0.576   0.000  3.228    711
+9   1.470   0.078  4.832    711
+10 -0.921  -0.549  3.154    711
+11 -0.396  -0.164  3.094    711
+12  0.306   0.000  3.289    632
+
+== per-province MoM SD: min 1.65 Capiz median 3.44 max 4.88 Tawi-Tawi
+per-province zero share: min 0.0 median 0.094 max 0.396 Quezon
+provinces with zero share >= 0.25: 8
+pairwise MoM correlation across provinces: median 0.405 IQR [0.303 0.502]
+lag-1 autocorrelation of MoM per province: median 0.197 IQR [0.102 0.268]
+whole-file modified z>3.5 share (description only): 0.0722 count 605

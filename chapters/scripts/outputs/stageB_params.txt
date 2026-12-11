@@ -1,0 +1,93 @@
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+ASSERT OK: train_view B2: max date 2025-10 <= window end 2025-10; no B2 month present
+
+==== B1 parameter window (target months Feb 2018 .. 2023-10): 69 months
+Provinces with MoM > 0 per month: median 37, IQR 17-50
+k_max = floor(median count of rising provinces) = 37; k_min = 8 (researcher's choice)
+default k = k in [8, 37] with the lowest boundary tie rate (smallest k if equal) = 8 (s = 0.101)
+    share_kth_positive  tie_rate  mean_tied_at_kth  tie_assigned_share
+k                                                                     
+5                1.000     0.000             1.000               0.000
+8                0.986     0.014             1.087               0.004
+10               0.971     0.029             1.275               0.007
+12               0.884     0.116             2.232               0.023
+16               0.783     0.188             3.348               0.051
+20               0.725     0.232             4.275               0.079
+24               0.681     0.188             4.116               0.059
+28               0.652     0.174             3.971               0.058
+30               0.609     0.203             3.957               0.052
+32               0.594     0.174             3.768               0.045
+34               0.551     0.203             4.043               0.049
+36               0.522     0.188             3.928               0.043
+37               0.522     0.174             3.768               0.040
+40               0.464     0.159             3.899               0.027
+Tie-split share of positives at default k: 0.004
+Absolute target t = (1 - k/79) quantile of pooled training MoM: k=8: t=2.64%, k=12: t=1.84%, k=16: t=1.34%, k=20: t=0.98%, k=24: t=0.67%, k=28: t=0.42%, k=37: t=0.00%
+Pooled training MoM: mean 0.214%, SD 2.954%
+Task 2 grid (a = mean + ma*SD of pooled MoM; b = mean + mb*SD of monthly share rising >= a): broad-rise months in window
+  ma=0.5, mb=0.5: a=1.69%, b=0.254 -> 13 months
+  ma=0.5, mb=1.0: a=1.69%, b=0.341 -> 6 months
+  ma=0.5, mb=2.0: a=1.69%, b=0.515 -> 3 months
+  ma=1.0, mb=0.5: a=3.17%, b=0.153 -> 7 months
+  ma=1.0, mb=1.0: a=3.17%, b=0.225 -> 5 months: ['2018-08', '2018-09', '2020-04', '2023-08', '2023-09']
+  ma=1.0, mb=2.0: a=3.17%, b=0.370 -> 3 months
+  ma=2.0, mb=0.5: a=6.12%, b=0.081 -> 5 months
+  ma=2.0, mb=1.0: a=6.12%, b=0.132 -> 5 months
+  ma=2.0, mb=2.0: a=6.12%, b=0.234 -> 3 months
+
+==== B2 parameter window (target months Feb 2018 .. 2025-10): 93 months
+Provinces with MoM > 0 per month: median 32, IQR 17-48
+k_max = floor(median count of rising provinces) = 32; k_min = 8 (researcher's choice)
+default k = k in [8, 32] with the lowest boundary tie rate (smallest k if equal) = 8 (s = 0.101)
+    share_kth_positive  tie_rate  mean_tied_at_kth  tie_assigned_share
+k                                                                     
+5                1.000     0.000             1.000               0.000
+8                0.978     0.022             1.086               0.004
+10               0.935     0.032             1.247               0.008
+12               0.860     0.086             1.914               0.017
+16               0.763     0.151             2.774               0.040
+20               0.710     0.172             3.430               0.059
+24               0.667     0.151             3.344               0.045
+28               0.602     0.161             3.290               0.046
+30               0.548     0.161             3.258               0.039
+32               0.516     0.151             3.097               0.035
+34               0.484     0.151             3.258               0.036
+36               0.462     0.140             3.172               0.032
+37               0.462     0.129             3.054               0.029
+40               0.409     0.129             3.161               0.020
+Tie-split share of positives at default k: 0.004
+Absolute target t = (1 - k/79) quantile of pooled training MoM: k=8: t=2.74%, k=12: t=1.88%, k=16: t=1.33%, k=20: t=0.96%, k=24: t=0.65%, k=28: t=0.36%, k=32: t=0.16%
+Pooled training MoM: mean 0.023%, SD 3.092%
+Task 2 grid (a = mean + ma*SD of pooled MoM; b = mean + mb*SD of monthly share rising >= a): broad-rise months in window
+  ma=0.5, mb=0.5: a=1.57%, b=0.274 -> 18 months
+  ma=0.5, mb=1.0: a=1.57%, b=0.367 -> 11 months
+  ma=0.5, mb=2.0: a=1.57%, b=0.554 -> 6 months
+  ma=1.0, mb=0.5: a=3.12%, b=0.163 -> 14 months
+  ma=1.0, mb=1.0: a=3.12%, b=0.238 -> 8 months: ['2018-08', '2018-09', '2020-04', '2023-08', '2023-09', '2023-11', '2023-12', '2024-01']
+  ma=1.0, mb=2.0: a=3.12%, b=0.387 -> 6 months
+  ma=2.0, mb=0.5: a=6.21%, b=0.077 -> 9 months
+  ma=2.0, mb=1.0: a=6.21%, b=0.124 -> 8 months
+  ma=2.0, mb=2.0: a=6.21%, b=0.216 -> 4 months
+
+==== Stability check: B2-window values with the B1-window rules
+k_max B2 = 32 (B1: 37); default k B2 = 8 (B1: 8)
+ASSERT OK: train_view B2: max date 2025-10 <= window end 2025-10; no B2 month present
+Task 2, B1 rule (a=3.17%, b=0.225) inside B2 window: 8 broad-rise months: ['2018-08', '2018-09', '2020-04', '2023-08', '2023-09', '2023-11', '2023-12', '2024-01']
+
+Fallback gate (pre-registered threshold 0.10): tie-split share at default k in B1 window = 0.004 -> fallback NOT triggered
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+Regime flags on (forecast months) within B1 window: {'R1_EO39_ceiling': 2, 'R2_EO62_tariff': 0, 'R3_emergency': 0, 'R4_import_suspension': 0, 'R5_EO105_mechanism': 0, 'R6_EO118_ceiling': 0}
+ASSERT OK: train_view B2: max date 2025-10 <= window end 2025-10; no B2 month present
+Regime flags on (forecast months) within B2 window: {'R1_EO39_ceiling': 2, 'R2_EO62_tariff': 16, 'R3_emergency': 8, 'R4_import_suspension': 2, 'R5_EO105_mechanism': 0, 'R6_EO118_ceiling': 0}
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+h1, B1 window: training target months 2019-02..2023-10 (57 months, 4503 rows); rows with any missing feature: 0
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+h2, B1 window: training target months 2019-03..2023-10 (56 months, 4424 rows); rows with any missing feature: 0
+
+==== DSC3 null simulation (data-free): 95th percentile of mean lift (precision@k - k/79) under random ranking
+k=8:  n=6: 0.065  n=9: 0.052  n=12: 0.055  n=24: 0.034
+k=20:  n=6: 0.055  n=9: 0.047  n=12: 0.039  n=24: 0.028
+k=37:  n=6: 0.041  n=9: 0.033  n=12: 0.029  n=24: 0.020
+
+Assertions recorded: 8

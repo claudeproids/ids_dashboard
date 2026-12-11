@@ -1,0 +1,258 @@
+Stage C score on SYNTHETIC panel (no real data); shape (107, 79)
+
+==== C2 PRIMARY (h1): B1, selected logistic {'C': 0.1}
+
+---- PRIMARY (h1): B1, k=8, months=12
+mean precision@8 0.083 (lift -0.018); mean AP 0.151 (base rate 0.101)
+  vs same_as_last_month  : baseline precision 0.083, AP 0.126; mean diff +0.000; D1 option A (per-block bootstrap 95%) [-0.094, +0.073]; D1 option B (months won/tied/lost) 5/4/3
+  vs seasonal_naive      : baseline precision 0.094, AP 0.133; mean diff -0.010; D1 option A (per-block bootstrap 95%) [-0.083, +0.062]; D1 option B (months won/tied/lost) 4/3/5
+  vs no_spike            : baseline precision 0.083, AP 0.101; mean diff +0.000; D1 option A (per-block bootstrap 95%) [-0.094, +0.083]; D1 option B (months won/tied/lost) 4/6/2
+  months with no positive in the top 8 (BSC3): 5 ['2024-01', '2024-04', '2024-05', '2024-10', '2024-11']
+  broad-rise months: none
+  calm months (12): model 0.083; last-month 0.083; seasonal 0.094; random 0.083
+  DSC3: evaluable months 12/12 (True); mean lift -0.018 vs null 95th pct 0.055 (False); interval vs best baseline (seasonal_naive) [-0.083, +0.062] excludes 0: False -> DESCRIPTIVE ONLY
+  BSC2 met (beats every baseline, per-block interval above 0): False
+  DSC1 point condition met (mean AP above s and every baseline): True; AP-difference intervals: same_as_last_month [-0.014, +0.062]; seasonal_naive [-0.034, +0.069]; no_spike [+0.015, +0.088]
+    tau  positives  precision  avg_precision  base_same_as_last_month  base_seasonal_naive  base_no_spike  broad
+2023-12          8      0.125          0.107                    0.000                0.125          0.000      0
+2024-01          8      0.000          0.100                    0.000                0.250          0.375      0
+2024-02          8      0.125          0.227                    0.000                0.000          0.000      0
+2024-03          8      0.125          0.139                    0.000                0.000          0.125      0
+2024-04          8      0.000          0.112                    0.125                0.125          0.000      0
+2024-05          8      0.000          0.091                    0.375                0.125          0.000      0
+2024-06          8      0.125          0.119                    0.000                0.000          0.125      0
+2024-07          8      0.125          0.229                    0.125                0.125          0.125      0
+2024-08          8      0.125          0.198                    0.250                0.125          0.000      0
+2024-09          8      0.250          0.279                    0.125                0.000          0.000      0
+2024-10          8      0.000          0.131                    0.000                0.125          0.000      0
+2024-11          8      0.000          0.078                    0.000                0.125          0.250      0
+  k-means B1 window: c=3, silhouette 0.225
+  k-means B1 window: c=4, silhouette 0.243
+  k-means B1 window: c=5, silhouette 0.227
+  chosen c=4 (highest silhouette)
+
+---- Errors by province (primary_h1, B1, k=8); full table in CSV
+  most-missed provinces: SYN08 missed 4 of 4; SYN66 missed 4 of 4; SYN01 missed 3 of 3; SYN26 missed 3 of 3; SYN37 missed 3 of 3; SYN46 missed 3 of 3; SYN10 missed 2 of 2; SYN11 missed 2 of 2
+  provinces never positive: 17; never listed: 54
+  BARMM (0 provinces): positives 0, caught 0 (nan), listed 0, false alarms 0
+  long flat-run provinces (0 provinces): positives 0, caught 0 (nan), listed 0, false alarms 0
+  all others (79 provinces): positives 96, caught 8 (0.08), listed 96, false alarms 88
+  cluster 0 (16 provinces; mean training MoM 0.16%, zero share 0.11): positives 24, caught 0 (0.00), listed 1
+  cluster 1 (30 provinces; mean training MoM -0.05%, zero share 0.09): positives 39, caught 3 (0.08), listed 30
+  cluster 2 (19 provinces; mean training MoM 0.11%, zero share 0.16): positives 16, caught 0 (0.00), listed 15
+  cluster 3 (14 provinces; mean training MoM -0.24%, zero share 0.17): positives 17, caught 5 (0.29), listed 50
+  family logistic: selected setting (above)
+  family naive_bayes {}: mean precision@8 0.073, mean AP 0.121
+  family tree {'max_depth': 6, 'min_samples_leaf': 20}: mean precision@8 0.021, mean AP 0.107
+  family knn {'n_neighbors': 61, 'pca': 5}: mean precision@8 0.156, mean AP 0.135
+  family random_forest {'max_depth': None, 'min_samples_leaf': 20}: mean precision@8 0.073, mean AP 0.152
+  k curve B1 h1 (k: model / last-month / seasonal / random):
+   8: 0.083/0.083/0.094/0.083; 9: 0.083/0.083/0.111/0.093; 10: 0.133/0.125/0.108/0.108; 11: 0.114/0.129/0.136/0.129; 12: 0.153/0.146/0.139/0.118; 13: 0.141/0.154/0.141/0.128; 14: 0.143/0.155/0.161/0.155; 15: 0.156/0.156/0.189/0.178; 16: 0.177/0.167/0.203/0.188; 17: 0.191/0.191/0.235/0.216; 18: 0.199/0.213/0.250/0.222; 19: 0.224/0.241/0.268/0.237; 20: 0.263/0.246/0.275/0.246; 21: 0.250/0.254/0.278/0.258; 22: 0.261/0.280/0.284/0.273; 23: 0.279/0.293/0.304/0.293; 24: 0.274/0.309/0.309/0.313; 25: 0.287/0.313/0.327/0.333; 26: 0.343/0.324/0.337/0.343; 27: 0.333/0.343/0.349/0.355; 28: 0.366/0.345/0.357/0.348; 29: 0.365/0.365/0.379/0.351; 30: 0.372/0.378/0.406/0.383; 31: 0.401/0.384/0.425/0.392; 32: 0.411/0.385/0.440/0.406; 33: 0.434/0.399/0.442/0.422; 34: 0.456/0.404/0.458/0.441; 35: 0.476/0.424/0.469/0.443; 36: 0.475/0.431/0.484/0.461; 37: 0.495/0.453/0.500/0.466
+  k curve: model above last-month at 13 of 30 k values; above seasonal at 6; above random at 14; mean precision across k 0.278
+
+==== C2 Horizon 2 (sensitivity item 2): B1, selected logistic {'C': 0.01}
+
+---- Horizon 2 (sensitivity item 2): B1, k=8, months=12
+mean precision@8 0.083 (lift -0.018); mean AP 0.141 (base rate 0.101)
+  vs same_as_last_month  : baseline precision 0.062, AP 0.124; mean diff +0.021; D1 option A (per-block bootstrap 95%) [-0.031, +0.073]; D1 option B (months won/tied/lost) 4/6/2
+  vs seasonal_naive      : baseline precision 0.094, AP 0.133; mean diff -0.010; D1 option A (per-block bootstrap 95%) [-0.073, +0.052]; D1 option B (months won/tied/lost) 2/7/3
+  vs no_spike            : baseline precision 0.083, AP 0.101; mean diff +0.000; D1 option A (per-block bootstrap 95%) [-0.104, +0.094]; D1 option B (months won/tied/lost) 6/2/4
+  months with no positive in the top 8 (BSC3): 5 ['2024-01', '2024-03', '2024-04', '2024-06', '2024-11']
+  broad-rise months: none
+  calm months (12): model 0.083; last-month 0.062; seasonal 0.094; random 0.083
+  DSC3: evaluable months 12/12 (True); mean lift -0.018 vs null 95th pct 0.055 (False); interval vs best baseline (seasonal_naive) [-0.073, +0.052] excludes 0: False -> DESCRIPTIVE ONLY
+  BSC2 met (beats every baseline, per-block interval above 0): False
+  DSC1 point condition met (mean AP above s and every baseline): True; AP-difference intervals: same_as_last_month [-0.001, +0.038]; seasonal_naive [-0.032, +0.049]; no_spike [+0.011, +0.072]
+    tau  positives  precision  avg_precision  base_same_as_last_month  base_seasonal_naive  base_no_spike  broad
+2023-12          8      0.125          0.124                    0.000                0.125          0.000      0
+2024-01          8      0.000          0.113                    0.125                0.250          0.375      0
+2024-02          8      0.125          0.139                    0.125                0.000          0.000      0
+2024-03          8      0.000          0.095                    0.000                0.000          0.125      0
+2024-04          8      0.000          0.095                    0.000                0.125          0.000      0
+2024-05          8      0.125          0.135                    0.125                0.125          0.000      0
+2024-06          8      0.000          0.097                    0.125                0.000          0.125      0
+2024-07          8      0.125          0.239                    0.000                0.125          0.125      0
+2024-08          8      0.125          0.163                    0.000                0.125          0.000      0
+2024-09          8      0.250          0.264                    0.125                0.000          0.000      0
+2024-10          8      0.125          0.145                    0.125                0.125          0.000      0
+2024-11          8      0.000          0.086                    0.000                0.125          0.250      0
+  family logistic: selected setting (above)
+  family naive_bayes {}: mean precision@8 0.073, mean AP 0.114
+  family tree {'max_depth': 6, 'min_samples_leaf': 100}: mean precision@8 0.083, mean AP 0.121
+  family knn {'n_neighbors': 15, 'pca': 5}: mean precision@8 0.146, mean AP 0.152
+  family random_forest {'max_depth': 6, 'min_samples_leaf': 20}: mean precision@8 0.083, mean AP 0.128
+  k curve B1 h2 (k: model / last-month / seasonal / random):
+   8: 0.083/0.062/0.094/0.083; 9: 0.102/0.074/0.111/0.093; 10: 0.117/0.075/0.108/0.108; 11: 0.152/0.098/0.136/0.129; 12: 0.167/0.104/0.139/0.118; 13: 0.199/0.122/0.141/0.128; 14: 0.196/0.137/0.161/0.155; 15: 0.183/0.156/0.189/0.178; 16: 0.219/0.172/0.203/0.188; 17: 0.211/0.176/0.235/0.216; 18: 0.231/0.190/0.250/0.222; 19: 0.241/0.197/0.268/0.237; 20: 0.267/0.208/0.275/0.246; 21: 0.278/0.226/0.278/0.258; 22: 0.273/0.258/0.284/0.273; 23: 0.308/0.261/0.304/0.293; 24: 0.319/0.302/0.309/0.313; 25: 0.313/0.297/0.327/0.333; 26: 0.346/0.314/0.337/0.343; 27: 0.361/0.318/0.349/0.355; 28: 0.393/0.324/0.357/0.348; 29: 0.397/0.330/0.394/0.356; 30: 0.397/0.353/0.414/0.375; 31: 0.414/0.358/0.430/0.395; 32: 0.411/0.367/0.443/0.406; 33: 0.439/0.371/0.442/0.432; 34: 0.444/0.385/0.461/0.439; 35: 0.476/0.405/0.469/0.448; 36: 0.468/0.421/0.488/0.461; 37: 0.489/0.435/0.500/0.468
+  k curve: model above last-month at 30 of 30 k values; above seasonal at 13; above random at 27; mean precision across k 0.296
+
+==== C2 PRIMARY (h1): B2, selected logistic {'C': 0.1}
+
+---- PRIMARY (h1): B2, k=8, months=12
+mean precision@8 0.156 (lift +0.055); mean AP 0.170 (base rate 0.101)
+  vs same_as_last_month  : baseline precision 0.104, AP 0.159; mean diff +0.052; D1 option A (per-block bootstrap 95%) [-0.000, +0.125]; D1 option B (months won/tied/lost) 4/7/1
+  vs seasonal_naive      : baseline precision 0.125, AP 0.133; mean diff +0.031; D1 option A (per-block bootstrap 95%) [-0.073, +0.135]; D1 option B (months won/tied/lost) 6/2/4
+  vs no_spike            : baseline precision 0.073, AP 0.101; mean diff +0.083; D1 option A (per-block bootstrap 95%) [-0.021, +0.198]; D1 option B (months won/tied/lost) 6/2/4
+  months with no positive in the top 8 (BSC3): 4 ['2025-12', '2026-04', '2026-07', '2026-10']
+  broad-rise months (1): model 0.375; last-month 0.250; seasonal 0.125; random 0.000
+  calm months (11): model 0.136; last-month 0.091; seasonal 0.125; random 0.080
+  DSC3: evaluable months 12/12 (True); mean lift +0.055 vs null 95th pct 0.055 (False); interval vs best baseline (seasonal_naive) [-0.073, +0.135] excludes 0: False -> DESCRIPTIVE ONLY
+  BSC2 met (beats every baseline, per-block interval above 0): False
+  DSC1 point condition met (mean AP above s and every baseline): True; AP-difference intervals: same_as_last_month [-0.025, +0.049]; seasonal_naive [-0.015, +0.089]; no_spike [+0.029, +0.112]
+    tau  positives  precision  avg_precision  base_same_as_last_month  base_seasonal_naive  base_no_spike  broad
+2025-12          8      0.000          0.095                    0.125                0.125          0.000      0
+2026-01          8      0.125          0.141                    0.000                0.000          0.250      0
+2026-02          8      0.250          0.232                    0.250                0.125          0.125      0
+2026-03          8      0.375          0.331                    0.375                0.125          0.000      0
+2026-04          8      0.000          0.101                    0.000                0.125          0.125      0
+2026-05          8      0.125          0.141                    0.125                0.125          0.000      0
+2026-06          8      0.125          0.120                    0.000                0.375          0.000      0
+2026-07          8      0.000          0.110                    0.000                0.250          0.000      0
+2026-08          8      0.125          0.191                    0.125                0.000          0.250      0
+2026-09          8      0.375          0.250                    0.250                0.125          0.000      1
+2026-10          8      0.000          0.098                    0.000                0.000          0.125      0
+2026-11          8      0.375          0.235                    0.000                0.125          0.000      0
+  k-means B2 window: c=3, silhouette 0.273
+  k-means B2 window: c=4, silhouette 0.246
+  k-means B2 window: c=5, silhouette 0.233
+  chosen c=3 (highest silhouette)
+
+---- Errors by province (primary_h1, B2, k=8); full table in CSV
+  most-missed provinces: SYN57 missed 3 of 4; SYN07 missed 3 of 3; SYN48 missed 3 of 3; SYN66 missed 3 of 3; SYN69 missed 3 of 3; SYN28 missed 2 of 3; SYN00 missed 2 of 2; SYN05 missed 2 of 2
+  provinces never positive: 21; never listed: 51
+  BARMM (0 provinces): positives 0, caught 0 (nan), listed 0, false alarms 0
+  long flat-run provinces (0 provinces): positives 0, caught 0 (nan), listed 0, false alarms 0
+  all others (79 provinces): positives 96, caught 15 (0.16), listed 96, false alarms 81
+  cluster 0 (38 provinces; mean training MoM 0.11%, zero share 0.10): positives 33, caught 0 (0.00), listed 16
+  cluster 1 (19 provinces; mean training MoM -0.16%, zero share 0.15): positives 29, caught 13 (0.45), listed 74
+  cluster 2 (22 provinces; mean training MoM 0.12%, zero share 0.15): positives 34, caught 2 (0.06), listed 6
+  family logistic: selected setting (above)
+  family naive_bayes {}: mean precision@8 0.146, mean AP 0.160
+  family tree {'max_depth': 3, 'min_samples_leaf': 20}: mean precision@8 0.135, mean AP 0.116
+  family knn {'n_neighbors': 61, 'pca': 5}: mean precision@8 0.146, mean AP 0.132
+  family random_forest {'max_depth': None, 'min_samples_leaf': 50}: mean precision@8 0.125, mean AP 0.153
+  k curve B2 h1 (k: model / last-month / seasonal / random):
+   8: 0.156/0.104/0.125/0.073; 9: 0.130/0.093/0.130/0.083; 10: 0.142/0.108/0.150/0.100; 11: 0.144/0.136/0.159/0.121; 12: 0.160/0.139/0.160/0.118; 13: 0.192/0.167/0.173/0.141; 14: 0.196/0.179/0.208/0.125; 15: 0.156/0.183/0.206/0.156; 16: 0.198/0.182/0.229/0.172; 17: 0.216/0.191/0.221/0.176; 18: 0.218/0.218/0.236/0.181; 19: 0.241/0.241/0.237/0.184; 20: 0.254/0.250/0.246/0.183; 21: 0.258/0.278/0.250/0.198; 22: 0.269/0.292/0.265/0.227; 23: 0.264/0.322/0.286/0.250; 24: 0.288/0.333/0.302/0.260; 25: 0.300/0.333/0.300/0.270; 26: 0.359/0.353/0.301/0.279; 27: 0.327/0.377/0.309/0.299; 28: 0.396/0.384/0.330/0.307; 29: 0.382/0.394/0.342/0.322; 30: 0.383/0.400/0.361/0.347; 31: 0.395/0.414/0.382/0.358; 32: 0.432/0.422/0.388/0.378; 33: 0.414/0.437/0.402/0.394; 34: 0.449/0.439/0.412/0.404; 35: 0.462/0.450/0.424/0.419; 36: 0.475/0.468/0.433/0.440; 37: 0.484/0.477/0.446/0.453
+  k curve: model above last-month at 18 of 30 k values; above seasonal at 18; above random at 29; mean precision across k 0.291
+  DC 07 list (B2 only) k=34: model 0.449 vs DC07 0.404; diff interval [-0.002, +0.091]; months won/tied/lost 7/2/3
+  DC 07 list (B2 only) k=37: model 0.484 vs DC07 0.453; diff interval [-0.018, +0.079]; months won/tied/lost 6/2/4
+
+==== C2 Horizon 2 (sensitivity item 2): B2, selected logistic {'C': 0.1}
+
+---- Horizon 2 (sensitivity item 2): B2, k=8, months=12
+mean precision@8 0.115 (lift +0.013); mean AP 0.176 (base rate 0.101)
+  vs same_as_last_month  : baseline precision 0.073, AP 0.126; mean diff +0.042; D1 option A (per-block bootstrap 95%) [-0.021, +0.104]; D1 option B (months won/tied/lost) 4/6/2
+  vs seasonal_naive      : baseline precision 0.125, AP 0.133; mean diff -0.010; D1 option A (per-block bootstrap 95%) [-0.094, +0.083]; D1 option B (months won/tied/lost) 4/3/5
+  vs no_spike            : baseline precision 0.073, AP 0.101; mean diff +0.042; D1 option A (per-block bootstrap 95%) [-0.062, +0.156]; D1 option B (months won/tied/lost) 5/2/5
+  months with no positive in the top 8 (BSC3): 6 ['2025-12', '2026-01', '2026-02', '2026-04', '2026-07', '2026-10']
+  broad-rise months (1): model 0.375; last-month 0.125; seasonal 0.125; random 0.000
+  calm months (11): model 0.091; last-month 0.068; seasonal 0.125; random 0.080
+  DSC3: evaluable months 12/12 (True); mean lift +0.013 vs null 95th pct 0.055 (False); interval vs best baseline (seasonal_naive) [-0.094, +0.083] excludes 0: False -> DESCRIPTIVE ONLY
+  BSC2 met (beats every baseline, per-block interval above 0): False
+  DSC1 point condition met (mean AP above s and every baseline): True; AP-difference intervals: same_as_last_month [+0.009, +0.087]; seasonal_naive [-0.006, +0.104]; no_spike [+0.028, +0.133]
+    tau  positives  precision  avg_precision  base_same_as_last_month  base_seasonal_naive  base_no_spike  broad
+2025-12          8      0.000          0.086                    0.125                0.125          0.000      0
+2026-01          8      0.000          0.155                    0.000                0.000          0.250      0
+2026-02          8      0.000          0.134                    0.125                0.125          0.125      0
+2026-03          8      0.250          0.432                    0.250                0.125          0.000      0
+2026-04          8      0.000          0.099                    0.000                0.125          0.125      0
+2026-05          8      0.125          0.109                    0.000                0.125          0.000      0
+2026-06          8      0.125          0.249                    0.000                0.375          0.000      0
+2026-07          8      0.000          0.097                    0.000                0.250          0.000      0
+2026-08          8      0.125          0.238                    0.125                0.000          0.250      0
+2026-09          8      0.375          0.197                    0.125                0.125          0.000      1
+2026-10          8      0.000          0.101                    0.000                0.000          0.125      0
+2026-11          8      0.375          0.220                    0.125                0.125          0.000      0
+  family logistic: selected setting (above)
+  family naive_bayes {}: mean precision@8 0.115, mean AP 0.157
+  family tree {'max_depth': 4, 'min_samples_leaf': 100}: mean precision@8 0.167, mean AP 0.151
+  family knn {'n_neighbors': 121, 'pca': 5}: mean precision@8 0.115, mean AP 0.123
+  family random_forest {'max_depth': None, 'min_samples_leaf': 50}: mean precision@8 0.167, mean AP 0.175
+  k curve B2 h2 (k: model / last-month / seasonal / random):
+   8: 0.115/0.073/0.125/0.073; 9: 0.157/0.083/0.130/0.083; 10: 0.150/0.083/0.150/0.100; 11: 0.205/0.091/0.159/0.121; 12: 0.188/0.104/0.160/0.118; 13: 0.205/0.122/0.173/0.141; 14: 0.226/0.143/0.208/0.125; 15: 0.228/0.144/0.206/0.156; 16: 0.219/0.177/0.229/0.172; 17: 0.225/0.186/0.221/0.176; 18: 0.236/0.194/0.236/0.181; 19: 0.259/0.206/0.237/0.184; 20: 0.267/0.225/0.246/0.183; 21: 0.254/0.234/0.250/0.198; 22: 0.280/0.265/0.265/0.227; 23: 0.286/0.297/0.286/0.250; 24: 0.274/0.299/0.302/0.260; 25: 0.300/0.303/0.300/0.270; 26: 0.327/0.321/0.301/0.279; 27: 0.309/0.346/0.309/0.299; 28: 0.366/0.363/0.330/0.307; 29: 0.371/0.368/0.342/0.322; 30: 0.375/0.386/0.361/0.347; 31: 0.382/0.384/0.382/0.358; 32: 0.401/0.398/0.388/0.378; 33: 0.407/0.407/0.402/0.394; 34: 0.431/0.414/0.412/0.404; 35: 0.457/0.417/0.424/0.419; 36: 0.465/0.431/0.433/0.440; 37: 0.482/0.453/0.446/0.455
+  k curve: model above last-month at 24 of 30 k values; above seasonal at 22; above random at 30; mean precision across k 0.295
+  DC 07 list (B2 only) k=34: model 0.431 vs DC07 0.404; diff interval [-0.000, +0.056]; months won/tied/lost 6/3/3
+  DC 07 list (B2 only) k=37: model 0.482 vs DC07 0.455; diff interval [-0.009, +0.061]; months won/tied/lost 7/1/4
+D1 option C (pooled 24 months, supplementary) h1 vs same_as_last_month: mean diff +0.026 [-0.031, +0.078]
+D1 option C (pooled 24 months, supplementary) h1 vs seasonal_naive: mean diff +0.010 [-0.052, +0.073]
+D1 option C (pooled 24 months, supplementary) h1 vs no_spike: mean diff +0.042 [-0.031, +0.115]
+D1 option C (pooled 24 months, supplementary) h2 vs same_as_last_month: mean diff +0.031 [-0.005, +0.073]
+D1 option C (pooled 24 months, supplementary) h2 vs seasonal_naive: mean diff -0.010 [-0.068, +0.047]
+D1 option C (pooled 24 months, supplementary) h2 vs no_spike: mean diff +0.021 [-0.052, +0.099]
+
+---- Task 2 (primary; a=3.17%, b=0.225) B1 h1
+  persistence       : hits 0, misses 0, false alarms 1, correct calm 11
+  never             : hits 0, misses 0, false alarms 0, correct calm 12
+  lr_alarm_baserate : hits 0, misses 0, false alarms 7, correct calm 5
+  lr_alarm_05       : hits 0, misses 0, false alarms 0, correct calm 12
+    tau  share_at_target  actual  persistence  never  lr_prob  lr_alarm_baserate  lr_alarm_05  train_events  train_months
+2023-12            0.000       0            1      0    0.036                  0            0             4            69
+2024-01            0.000       0            0      0    0.073                  1            0             4            70
+2024-02            0.139       0            0      0    0.055                  0            0             4            71
+2024-03            0.038       0            0      0    0.055                  0            0             4            72
+2024-04            0.203       0            0      0    0.063                  1            0             4            73
+2024-05            0.013       0            0      0    0.041                  0            0             4            74
+2024-06            0.000       0            0      0    0.064                  1            0             4            75
+2024-07            0.013       0            0      0    0.036                  0            0             4            76
+2024-08            0.000       0            0      0    0.063                  1            0             4            77
+2024-09            0.063       0            0      0    0.063                  1            0             4            78
+2024-10            0.025       0            0      0    0.070                  1            0             4            79
+2024-11            0.000       0            0      0    0.064                  1            0             4            80
+
+---- Task 2 (primary; a=3.17%, b=0.225) B1 h2
+  persistence       : hits 0, misses 0, false alarms 1, correct calm 11
+  never             : hits 0, misses 0, false alarms 0, correct calm 12
+  lr_alarm_baserate : hits 0, misses 0, false alarms 2, correct calm 10
+  lr_alarm_05       : hits 0, misses 0, false alarms 0, correct calm 12
+    tau  share_at_target  actual  persistence  never  lr_prob  lr_alarm_baserate  lr_alarm_05  train_events  train_months
+2023-12            0.000       0            0      0    0.042                  0            0             3            67
+2024-01            0.000       0            1      0    0.014                  0            0             4            68
+2024-02            0.139       0            0      0    0.054                  0            0             4            69
+2024-03            0.038       0            0      0    0.080                  1            0             4            70
+2024-04            0.203       0            0      0    0.024                  0            0             4            71
+2024-05            0.013       0            0      0    0.044                  0            0             4            72
+2024-06            0.000       0            0      0    0.019                  0            0             4            73
+2024-07            0.013       0            0      0    0.050                  0            0             4            74
+2024-08            0.000       0            0      0    0.128                  1            0             4            75
+2024-09            0.063       0            0      0    0.048                  0            0             4            76
+2024-10            0.025       0            0      0    0.052                  0            0             4            77
+2024-11            0.000       0            0      0    0.024                  0            0             4            78
+
+---- Task 2 (primary; a=3.17%, b=0.225) B2 h1
+  persistence       : hits 0, misses 1, false alarms 2, correct calm 9
+  never             : hits 0, misses 1, false alarms 0, correct calm 11
+  lr_alarm_baserate : hits 0, misses 1, false alarms 5, correct calm 6
+  lr_alarm_05       : hits 0, misses 1, false alarms 0, correct calm 11
+    tau  share_at_target  actual  persistence  never  lr_prob  lr_alarm_baserate  lr_alarm_05  train_events  train_months
+2025-12            0.000       0            1      0    0.042                  0            0             6            93
+2026-01            0.000       0            0      0    0.022                  0            0             6            94
+2026-02            0.013       0            0      0    0.082                  1            0             6            95
+2026-03            0.000       0            0      0    0.079                  1            0             6            96
+2026-04            0.063       0            0      0    0.038                  0            0             6            97
+2026-05            0.000       0            0      0    0.069                  1            0             6            98
+2026-06            0.190       0            0      0    0.055                  0            0             6            99
+2026-07            0.013       0            0      0    0.051                  0            0             6           100
+2026-08            0.114       0            0      0    0.075                  1            0             6           101
+2026-09            0.329       1            0      0    0.057                  0            0             6           102
+2026-10            0.025       0            1      0    0.048                  0            0             7           103
+2026-11            0.000       0            0      0    0.104                  1            0             7           104
+
+---- Task 2 (primary; a=3.17%, b=0.225) B2 h2
+  persistence       : hits 0, misses 1, false alarms 2, correct calm 9
+  never             : hits 0, misses 1, false alarms 0, correct calm 11
+  lr_alarm_baserate : hits 1, misses 0, false alarms 6, correct calm 5
+  lr_alarm_05       : hits 0, misses 1, false alarms 0, correct calm 11
+    tau  share_at_target  actual  persistence  never  lr_prob  lr_alarm_baserate  lr_alarm_05  train_events  train_months
+2025-12            0.000       0            0      0    0.059                  1            0             5            91
+2026-01            0.000       0            1      0    0.016                  0            0             6            92
+2026-02            0.013       0            0      0    0.132                  1            0             6            93
+2026-03            0.000       0            0      0    0.073                  1            0             6            94
+2026-04            0.063       0            0      0    0.068                  1            0             6            95
+2026-05            0.000       0            0      0    0.096                  1            0             6            96
+2026-06            0.190       0            0      0    0.051                  0            0             6            97
+2026-07            0.013       0            0      0    0.079                  1            0             6            98
+2026-08            0.114       0            0      0    0.026                  0            0             6            99
+2026-09            0.329       1            0      0    0.064                  1            0             6           100
+2026-10            0.025       0            0      0    0.038                  0            0             6           101
+2026-11            0.000       0            1      0    0.013                  0            0             7           102
+
+Masking assertions recorded: 10; runtime 71 s; rc=0

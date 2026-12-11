@@ -1,0 +1,147 @@
+[
+ [
+  "1.1",
+  "Interviews were not possible, so the stakeholder analysis rests on public documents. Places where an interview would change the design are marked.\n\n**Table 1.1. Stakeholders and what the output gives them**",
+  "Interviews were not possible, so the stakeholder analysis rests on public documents. Places where an interview would change the design are marked (Table 1.1).\n\n**Table 1.1. Stakeholders and what the output gives them**"
+ ],
+ [
+  "1.2",
+  "**Task 1 (province ranking), primary**\n\n**Table 1.2. Task 1 success criteria (province ranking, primary)**",
+  "**Task 1 (province ranking), primary**\n\nTable 1.2 gives the Task 1 success criteria (province ranking, primary).\n\n**Table 1.2. Task 1 success criteria (province ranking, primary)**"
+ ],
+ [
+  "1.3",
+  "**Task 2 (national timing), supporting and exploratory**\n\n**Table 1.3. Task 2 success criteria (national timing, supporting)**",
+  "**Task 2 (national timing), supporting and exploratory**\n\nTable 1.3 gives the Task 2 success criteria (national timing, supporting).\n\n**Table 1.3. Task 2 success criteria (national timing, supporting)**"
+ ],
+ [
+  "1.4",
+  "## 1.9 Definition of Terms\n\n**Table 1.4. Definition of terms**",
+  "## 1.9 Definition of Terms\n\nTable 1.4 gives the definition of terms.\n\n**Table 1.4. Definition of terms**"
+ ],
+ [
+  "2.1",
+  "Kapoor and Narayanan (2023) classify leakage in ML-based science into eight kinds. Four apply here:\n\n**Table 2.1. Kinds of leakage relevant to this study (Kapoor & Narayanan, 2023)**",
+  "Kapoor and Narayanan (2023) classify leakage in ML-based science into eight kinds. Four apply here (Table 2.1):\n\n**Table 2.1. Kinds of leakage relevant to this study (Kapoor & Narayanan, 2023)**"
+ ],
+ [
+  "3.1",
+  "- The 119 regular-milled rows form a hierarchy:\n\n**Table 3.1. Regular-milled rows by geographic level**",
+  "- The 119 regular-milled rows form a hierarchy (Table 3.1):\n\n**Table 3.1. Regular-milled rows by geographic level**"
+ ],
+ [
+  "3.2",
+  "- Counts across the whole file:\n\n**Table 3.2. Cell codes in the file**",
+  "- Counts across the whole file (Table 3.2):\n\n**Table 3.2. Cell codes in the file**"
+ ],
+ [
+  "3.3",
+  "**Data dictionary.** This follows the lecture's template, which includes a column for availability at prediction time (CRISP-DM Lecture, \"The Data Dictionary\").\n\n**Table 3.3. Data dictionary**",
+  "**Data dictionary.** This follows the lecture's template, which includes a column for availability at prediction time (CRISP-DM Lecture, \"The Data Dictionary\"; see Table 3.3).\n\n**Table 3.3. Data dictionary**"
+ ],
+ [
+  "3.4",
+  "The table uses the six quality dimensions in the course guideline (Course Guideline, Week 4) and adds the lecture's leakage question (2.1, 2.6). It is the CRISP-DM data quality report: problems found and possible solutions (Chapman et al., 2000).\n\n**Table 3.4. Data quality report**",
+  "The table uses the six quality dimensions in the course guideline (Course Guideline, Week 4) and adds the lecture's leakage question (2.1, 2.6). It is the CRISP-DM data quality report: problems found and possible solutions (Chapman et al., 2000; see Table 3.4).\n\n**Table 3.4. Data quality report**"
+ ],
+ [
+  "3.5",
+  "  - This uses the target month's own price, which is already the label, and earlier months only. Subset sizes for the whole panel (description):\n\n**Table 3.5. Subset sizes for the trailing-run exclusion check (whole panel)**",
+  "  - This uses the target month's own price, which is already the label, and earlier months only. Subset sizes for the whole panel (description) (Table 3.5):\n\n**Table 3.5. Subset sizes for the trailing-run exclusion check (whole panel)**"
+ ],
+ [
+  "3.6",
+  "### 3.2.13 Audit: What Each Step Uses, and Whether It Looks Past the Forecast Date\n\n**Table 3.6. Cleaning audit: data window of each step**",
+  "### 3.2.13 Audit: What Each Step Uses, and Whether It Looks Past the Forecast Date\n\nTable 3.6 gives the cleaning audit: data window of each step.\n\n**Table 3.6. Cleaning audit: data window of each step**"
+ ],
+ [
+  "3.7",
+  "**Order of decisions (disclosure; Supplementary File S10, check S7).** No cleaning parameter was derived from evaluation-block values. Two choices, however, were made after some evaluation-block values had already been seen. Both are disclosed here.\n\n**Table 3.7. Order of decisions: cleaning parameters and earlier sightings**",
+  "**Order of decisions (disclosure; Supplementary File S10, check S7).** No cleaning parameter was derived from evaluation-block values. Two choices, however, were made after some evaluation-block values had already been seen. Both are disclosed here (Table 3.7).\n\n**Table 3.7. Order of decisions: cleaning parameters and earlier sightings**"
+ ],
+ [
+  "3.8",
+  "- **Effect on data (B1 window).**\n\n**Table 3.8. Effect of *k* on the relative target (B1 window)**",
+  "- **Effect on data (B1 window).**\n\nTable 3.8 gives the effect of *k* on the relative target (B1 window).\n\n**Table 3.8. Effect of *k* on the relative target (B1 window)**"
+ ],
+ [
+  "3.9",
+  "The information month is *i* = τ − *h*: τ − 1 at horizon 1, and τ − 2 at horizon 2. Each target-month row needs the price at *i* − 12, so the first usable target month is February 2019 (horizon 1) or March 2019 (horizon 2).\n\n**Table 3.9. Features**",
+  "The information month is *i* = τ − *h*: τ − 1 at horizon 1, and τ − 2 at horizon 2. Each target-month row needs the price at *i* − 12, so the first usable target month is February 2019 (horizon 1) or March 2019 (horizon 2) (Table 3.9).\n\n**Table 3.9. Features**"
+ ],
+ [
+  "3.10",
+  "- the ₱53 suggested retail price (no issuance has been found).\n\n**Table 3.10. Regime flags**",
+  "- the ₱53 suggested retail price (no issuance has been found).\n\nTable 3.10 gives the regime flags.\n\n**Table 3.10. Regime flags**"
+ ],
+ [
+  "3.11",
+  "**95th percentile of mean lift under chance:**\n\n**Table 3.11. 95th percentile of mean lift under chance (data-free simulation)**",
+  "**95th percentile of mean lift under chance:**\n\nTable 3.11 gives the 95th percentile of mean lift under chance (data-free simulation).\n\n**Table 3.11. 95th percentile of mean lift under chance (data-free simulation)**"
+ ],
+ [
+  "3.12",
+  "### 3.6.5 Leakage Audit (3.3 to 3.6)\n\n**Table 3.12. Leakage audit for 3.3 to 3.6**",
+  "### 3.6.5 Leakage Audit (3.3 to 3.6)\n\nTable 3.12 gives the leakage audit for 3.3 to 3.6.\n\n**Table 3.12. Leakage audit for 3.3 to 3.6**"
+ ],
+ [
+  "3.13",
+  "### 3.7.1 Models and Hyperparameter Grids (pre-registered)\n\n**Table 3.13. Models and hyperparameter grids**",
+  "### 3.7.1 Models and Hyperparameter Grids (pre-registered)\n\nTable 3.13 gives the models and hyperparameter grids.\n\n**Table 3.13. Models and hyperparameter grids**"
+ ],
+ [
+  "3.14",
+  "### 3.8.2 Baselines\n\n**Table 3.14. Baselines**",
+  "### 3.8.2 Baselines\n\nTable 3.14 gives the baselines.\n\n**Table 3.14. Baselines**"
+ ],
+ [
+  "3.15",
+  "### 3.11.1 Agency-dependent items (from Appendix C; no reply assumed)\n\n**Table 3.15. Agency-dependent items**",
+  "### 3.11.1 Agency-dependent items (from Appendix C; no reply assumed)\n\nTable 3.15 gives the agency-dependent items.\n\n**Table 3.15. Agency-dependent items**"
+ ],
+ [
+  "4.2",
+  "### 4.0.5 Structure of Chapters 4 and 5 (researchers' decision, final)\n\n**Table 4.2. Course sources for the structure of Chapters 4 and 5**",
+  "### 4.0.5 Structure of Chapters 4 and 5 (researchers' decision, final)\n\nTable 4.2 gives the course sources for the structure of Chapters 4 and 5.\n\n**Table 4.2. Course sources for the structure of Chapters 4 and 5**"
+ ],
+ [
+  "4.4",
+  "Source: `stageC1_tuning.txt`. The folds are the last 12 window months: November 2022 to October 2023 (B1) and November 2024 to October 2025 (B2). The selection metric is mean validation precision@8.\n\n**Table 4.4. Best setting per family (validation mean precision@8 / mean AP)**",
+  "Source: `stageC1_tuning.txt`. The folds are the last 12 window months: November 2022 to October 2023 (B1) and November 2024 to October 2025 (B2). The selection metric is mean validation precision@8 (Table 4.4).\n\n**Table 4.4. Best setting per family (validation mean precision@8 / mean AP)**"
+ ],
+ [
+  "4.7",
+  "**DSC3 (pre-registered feasibility rule).**\n\n**Table 4.7. Feasibility rule DSC3, per block**",
+  "**DSC3 (pre-registered feasibility rule).**\n\nTable 4.7 gives the feasibility rule DSC3, per block.\n\n**Table 4.7. Feasibility rule DSC3, per block**"
+ ],
+ [
+  "4.10",
+  "## 4.5 Horizon 2 (sensitivity item 2)\n\n**Table 4.10. Horizon 2 results (sensitivity item 2)**",
+  "## 4.5 Horizon 2 (sensitivity item 2)\n\nTable 4.10 gives the horizon 2 results (sensitivity item 2).\n\n**Table 4.10. Horizon 2 results (sensitivity item 2)**"
+ ],
+ [
+  "4.12",
+  "Source: `stageC2_errors_by_province_*.csv`; `stageC2_scoring.txt`; `stageC4_derived.txt`. Horizon 1, *k* = 8.\n\n**Table 4.12. Errors by province, horizon 1, *k* = 8**",
+  "Source: `stageC2_errors_by_province_*.csv`; `stageC2_scoring.txt`; `stageC4_derived.txt`. Horizon 1, *k* = 8.\n\nTable 4.12 gives the errors by province, horizon 1, *k* = 8.\n\n**Table 4.12. Errors by province, horizon 1, *k* = 8**"
+ ],
+ [
+  "4.13",
+  "Source: `stageC2_task2_*.csv`; `stageC2_scoring.txt`. The broad-rise months in the blocks are 2023-12 and 2024-01 (B1), and 2025-12 to 2026-04 (B2).\n\n**Table 4.13. Main Task 2 result: rules table (no intervals; few events)**",
+  "Source: `stageC2_task2_*.csv`; `stageC2_scoring.txt`. The broad-rise months in the blocks are 2023-12 and 2024-01 (B1), and 2025-12 to 2026-04 (B2).\n\nTable 4.13 gives the main Task 2 result: rules table (no intervals; few events).\n\n**Table 4.13. Main Task 2 result: rules table (no intervals; few events)**"
+ ],
+ [
+  "4.16",
+  "### 4.11.1 Deviations Table\n\n**Table 4.16. Deviations from the pre-registration**",
+  "### 4.11.1 Deviations Table\n\nTable 4.16 gives the deviations from the pre-registration.\n\n**Table 4.16. Deviations from the pre-registration**"
+ ],
+ [
+  "4.17",
+  "### 4.11.2 Status of Every Pre-registered Item\n\n**Table 4.17. Status of every pre-registered item**",
+  "### 4.11.2 Status of Every Pre-registered Item\n\nTable 4.17 gives the status of every pre-registered item.\n\n**Table 4.17. Status of every pre-registered item**"
+ ],
+ [
+  "4A.1",
+  "L2 logistic regression, C = 1, two predictors (the share of provinces rising by at least *a* at the information month, and the median MoM change at the information month), refitted each month. Source: `stageC2_task2_*.csv`.\n\n**Table 4A.1. Exploratory Task 2 logistic regression (hits / misses / false alarms)**",
+  "L2 logistic regression, C = 1, two predictors (the share of provinces rising by at least *a* at the information month, and the median MoM change at the information month), refitted each month. Source: `stageC2_task2_*.csv`.\n\nTable 4A.1 gives the exploratory Task 2 logistic regression (hits / misses / false alarms).\n\n**Table 4A.1. Exploratory Task 2 logistic regression (hits / misses / false alarms)**"
+ ]
+]

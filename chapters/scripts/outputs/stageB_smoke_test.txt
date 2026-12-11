@@ -1,0 +1,26 @@
+SYNTHETIC panel shape: (107, 79) | columns start with 'SYN': True
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+ASSERT OK: tune B1 h1: max target month used 2023-10 <= 2023-10
+SYNTHETIC B1 h1: selected logistic {'C': 0.1} (validation precision@8 0.115); block mean precision@8 0.083 vs random 0.101; baselines: last-month 0.083, seasonal 0.094, no-spike 0.083; bootstrap 95% interval of difference vs last-month [-0.094, 0.073]
+ASSERT OK: tune B1 h2: max target month used 2023-10 <= 2023-10
+SYNTHETIC B1 h2: selected logistic {'C': 0.01} (validation precision@8 0.146); block mean precision@8 0.083 vs random 0.101; baselines: last-month 0.062, seasonal 0.094, no-spike 0.083; bootstrap 95% interval of difference vs last-month [-0.031, 0.073]
+ASSERT OK: train_view B2: max date 2025-10 <= window end 2025-10; no B2 month present
+ASSERT OK: tune B2 h1: max target month used 2025-10 <= 2025-10
+SYNTHETIC B2 h1: selected logistic {'C': 0.01} (validation precision@8 0.062); block mean precision@8 0.135 vs random 0.101; baselines: last-month 0.104, seasonal 0.125, no-spike 0.073; bootstrap 95% interval of difference vs last-month [-0.021, 0.104]
+ASSERT OK: tune B2 h2: max target month used 2025-10 <= 2025-10
+SYNTHETIC B2 h2: selected logistic {'C': 0.01} (validation precision@8 0.094); block mean precision@8 0.125 vs random 0.101; baselines: last-month 0.073, seasonal 0.125, no-spike 0.073; bootstrap 95% interval of difference vs last-month [-0.010, 0.115]
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+SYNTHETIC tie rule random: positives per month min 8 max 8; tie-split positives 59
+SYNTHETIC tie rule include: positives per month min 8 max 16; tie-split positives 0
+SYNTHETIC tie rule exclude: positives per month min 0 max 7; tie-split positives 0
+SYNTHETIC absolute target t=2.64%: positive share 0.106
+ASSERT OK: train_view B1: max date 2023-10 <= window end 2023-10; no B1 month present
+SYNTHETIC log vs percentage change: relative labels identical: True
+SYNTHETIC Task 2 B1: broad-rise months 0; persistence hits 0; never-rule hits 0
+SYNTHETIC Task 2 B2: broad-rise months 1; persistence hits 0; never-rule hits 0
+ASSERT OK: train_view B2: max date 2025-10 <= window end 2025-10; no B2 month present
+SYNTHETIC B2 h1 k=34 (logistic C=1): DC07 baseline column present: True | at k=8 present: False
+Real-data lock holds: Real-data scoring is locked until Gate B is approved.
+Masking assertions recorded: 9
+Runtime 210 s
+rc=0

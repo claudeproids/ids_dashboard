@@ -1,0 +1,15 @@
+| Number | Stage A | Re-derived (plain Python) | Result |
+|---|---|---|---|
+| MoM changes | 8374 | 8374 | Match |
+| Whole runs L>=5 (runs) | 31 | 31 | Match |
+| Whole runs L>=5 (province-months) | 218 | 218 | Match |
+| Trailing L>=5 (province-months) | 94 | 94 | Match |
+| B1 reversal (r>=0.5 of diagnosable) | (38, 270) | (38, 270) | Match |
+| B2 reversal (r>=0.5 of diagnosable) | (66, 401) | (66, 401) | Match |
+| B1 dev flags | 305 | 305 | Match |
+| B2 dev flags | 406 | 406 | Match |
+| B1 raw flags | 384 | 384 | Match |
+| Eta^2 month, B1 window | 0.391 | 0.391 | Match |
+| Quirino score matches Stage A (17.30) | True | True | Match |
+
+Mismatches: 0

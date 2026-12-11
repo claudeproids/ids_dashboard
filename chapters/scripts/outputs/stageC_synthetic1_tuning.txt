@@ -1,0 +1,181 @@
+Stage C tune on SYNTHETIC panel (no real data); shape (107, 79)
+
+==== C1 tuning B1 h1: folds 2022-11..2023-10 (12 one-month folds, inside window)
+family         params                                 mean_prec@8  mean_AP
+logistic       {'C': 0.01}                            0.094       0.128
+logistic       {'C': 0.1}                             0.115       0.132
+logistic       {'C': 1.0}                             0.104       0.130
+logistic       {'C': 10.0}                            0.104       0.130
+tree           {'max_depth': 2, 'min_samples_leaf': 20} 0.062       0.101
+tree           {'max_depth': 2, 'min_samples_leaf': 50} 0.062       0.102
+tree           {'max_depth': 2, 'min_samples_leaf': 100} 0.062       0.110
+tree           {'max_depth': 3, 'min_samples_leaf': 20} 0.062       0.101
+tree           {'max_depth': 3, 'min_samples_leaf': 50} 0.062       0.103
+tree           {'max_depth': 3, 'min_samples_leaf': 100} 0.083       0.117
+tree           {'max_depth': 4, 'min_samples_leaf': 20} 0.083       0.121
+tree           {'max_depth': 4, 'min_samples_leaf': 50} 0.062       0.106
+tree           {'max_depth': 4, 'min_samples_leaf': 100} 0.073       0.121
+tree           {'max_depth': 6, 'min_samples_leaf': 20} 0.094       0.136
+tree           {'max_depth': 6, 'min_samples_leaf': 50} 0.010       0.100
+tree           {'max_depth': 6, 'min_samples_leaf': 100} 0.031       0.120
+knn            {'n_neighbors': 15, 'pca': None}       0.052       0.109
+knn            {'n_neighbors': 15, 'pca': 5}          0.073       0.126
+knn            {'n_neighbors': 31, 'pca': None}       0.052       0.103
+knn            {'n_neighbors': 31, 'pca': 5}          0.104       0.126
+knn            {'n_neighbors': 61, 'pca': None}       0.083       0.131
+knn            {'n_neighbors': 61, 'pca': 5}          0.115       0.125
+knn            {'n_neighbors': 121, 'pca': None}      0.094       0.134
+knn            {'n_neighbors': 121, 'pca': 5}         0.083       0.125
+naive_bayes    {}                                     0.083       0.133
+random_forest  {'max_depth': 3, 'min_samples_leaf': 20} 0.052       0.125
+random_forest  {'max_depth': 3, 'min_samples_leaf': 50} 0.052       0.111
+random_forest  {'max_depth': 6, 'min_samples_leaf': 20} 0.062       0.129
+random_forest  {'max_depth': 6, 'min_samples_leaf': 50} 0.052       0.112
+random_forest  {'max_depth': None, 'min_samples_leaf': 20} 0.073       0.118
+random_forest  {'max_depth': None, 'min_samples_leaf': 50} 0.042       0.108
+Best mean precision@8 (any setting): 0.115; band 1/k = 0.125
+SELECTED: logistic {'C': 0.1} mean precision@8 0.115, mean AP 0.132
+  best in family logistic: {'C': 0.1} 0.115 / AP 0.132; fold SD 0.113
+  best in family naive_bayes: {} 0.083 / AP 0.133; fold SD 0.111
+  best in family tree: {'max_depth': 6, 'min_samples_leaf': 20} 0.094 / AP 0.136; fold SD 0.108
+  best in family knn: {'n_neighbors': 61, 'pca': 5} 0.115 / AP 0.125; fold SD 0.084
+  best in family random_forest: {'max_depth': None, 'min_samples_leaf': 20} 0.073 / AP 0.118; fold SD 0.099
+  Reliability (validation folds, selected setting; not calibrated, description only):
+    predicted [0.05,0.10): n=528, mean predicted 0.093, observed 0.104
+    predicted [0.10,0.20): n=420, mean predicted 0.109, observed 0.098
+
+==== C1 tuning B1 h2: folds 2022-11..2023-10 (12 one-month folds, inside window)
+family         params                                 mean_prec@8  mean_AP
+logistic       {'C': 0.01}                            0.146       0.159
+logistic       {'C': 0.1}                             0.135       0.164
+logistic       {'C': 1.0}                             0.135       0.164
+logistic       {'C': 10.0}                            0.135       0.164
+tree           {'max_depth': 2, 'min_samples_leaf': 20} 0.073       0.101
+tree           {'max_depth': 2, 'min_samples_leaf': 50} 0.073       0.111
+tree           {'max_depth': 2, 'min_samples_leaf': 100} 0.073       0.100
+tree           {'max_depth': 3, 'min_samples_leaf': 20} 0.062       0.101
+tree           {'max_depth': 3, 'min_samples_leaf': 50} 0.073       0.111
+tree           {'max_depth': 3, 'min_samples_leaf': 100} 0.052       0.105
+tree           {'max_depth': 4, 'min_samples_leaf': 20} 0.052       0.102
+tree           {'max_depth': 4, 'min_samples_leaf': 50} 0.073       0.111
+tree           {'max_depth': 4, 'min_samples_leaf': 100} 0.073       0.115
+tree           {'max_depth': 6, 'min_samples_leaf': 20} 0.073       0.101
+tree           {'max_depth': 6, 'min_samples_leaf': 50} 0.073       0.114
+tree           {'max_depth': 6, 'min_samples_leaf': 100} 0.115       0.138
+knn            {'n_neighbors': 15, 'pca': None}       0.115       0.121
+knn            {'n_neighbors': 15, 'pca': 5}          0.115       0.139
+knn            {'n_neighbors': 31, 'pca': None}       0.115       0.131
+knn            {'n_neighbors': 31, 'pca': 5}          0.104       0.137
+knn            {'n_neighbors': 61, 'pca': None}       0.094       0.127
+knn            {'n_neighbors': 61, 'pca': 5}          0.073       0.124
+knn            {'n_neighbors': 121, 'pca': None}      0.083       0.134
+knn            {'n_neighbors': 121, 'pca': 5}         0.115       0.133
+naive_bayes    {}                                     0.104       0.155
+random_forest  {'max_depth': 3, 'min_samples_leaf': 20} 0.125       0.165
+random_forest  {'max_depth': 3, 'min_samples_leaf': 50} 0.104       0.143
+random_forest  {'max_depth': 6, 'min_samples_leaf': 20} 0.135       0.163
+random_forest  {'max_depth': 6, 'min_samples_leaf': 50} 0.104       0.143
+random_forest  {'max_depth': None, 'min_samples_leaf': 20} 0.135       0.157
+random_forest  {'max_depth': None, 'min_samples_leaf': 50} 0.083       0.143
+Best mean precision@8 (any setting): 0.146; band 1/k = 0.125
+SELECTED: logistic {'C': 0.01} mean precision@8 0.146, mean AP 0.159
+  best in family logistic: {'C': 0.01} 0.146 / AP 0.159; fold SD 0.072
+  best in family naive_bayes: {} 0.104 / AP 0.155; fold SD 0.117
+  best in family tree: {'max_depth': 6, 'min_samples_leaf': 100} 0.115 / AP 0.138; fold SD 0.099
+  best in family knn: {'n_neighbors': 15, 'pca': 5} 0.115 / AP 0.139; fold SD 0.099
+  best in family random_forest: {'max_depth': 6, 'min_samples_leaf': 20} 0.135 / AP 0.163; fold SD 0.125
+  Reliability (validation folds, selected setting; not calibrated, description only):
+    predicted [0.05,0.10): n=459, mean predicted 0.094, observed 0.094
+    predicted [0.10,0.20): n=489, mean predicted 0.107, observed 0.108
+
+==== C1 tuning B2 h1: folds 2024-11..2025-10 (12 one-month folds, inside window)
+family         params                                 mean_prec@8  mean_AP
+logistic       {'C': 0.01}                            0.062       0.123
+logistic       {'C': 0.1}                             0.062       0.123
+logistic       {'C': 1.0}                             0.062       0.121
+logistic       {'C': 10.0}                            0.062       0.121
+tree           {'max_depth': 2, 'min_samples_leaf': 20} 0.125       0.118
+tree           {'max_depth': 2, 'min_samples_leaf': 50} 0.125       0.118
+tree           {'max_depth': 2, 'min_samples_leaf': 100} 0.115       0.103
+tree           {'max_depth': 3, 'min_samples_leaf': 20} 0.146       0.120
+tree           {'max_depth': 3, 'min_samples_leaf': 50} 0.146       0.116
+tree           {'max_depth': 3, 'min_samples_leaf': 100} 0.073       0.115
+tree           {'max_depth': 4, 'min_samples_leaf': 20} 0.115       0.114
+tree           {'max_depth': 4, 'min_samples_leaf': 50} 0.104       0.115
+tree           {'max_depth': 4, 'min_samples_leaf': 100} 0.094       0.113
+tree           {'max_depth': 6, 'min_samples_leaf': 20} 0.125       0.135
+tree           {'max_depth': 6, 'min_samples_leaf': 50} 0.073       0.111
+tree           {'max_depth': 6, 'min_samples_leaf': 100} 0.115       0.126
+knn            {'n_neighbors': 15, 'pca': None}       0.073       0.120
+knn            {'n_neighbors': 15, 'pca': 5}          0.083       0.113
+knn            {'n_neighbors': 31, 'pca': None}       0.094       0.139
+knn            {'n_neighbors': 31, 'pca': 5}          0.073       0.111
+knn            {'n_neighbors': 61, 'pca': None}       0.135       0.137
+knn            {'n_neighbors': 61, 'pca': 5}          0.135       0.138
+knn            {'n_neighbors': 121, 'pca': None}      0.094       0.127
+knn            {'n_neighbors': 121, 'pca': 5}         0.104       0.139
+naive_bayes    {}                                     0.042       0.110
+random_forest  {'max_depth': 3, 'min_samples_leaf': 20} 0.094       0.141
+random_forest  {'max_depth': 3, 'min_samples_leaf': 50} 0.094       0.148
+random_forest  {'max_depth': 6, 'min_samples_leaf': 20} 0.094       0.131
+random_forest  {'max_depth': 6, 'min_samples_leaf': 50} 0.104       0.135
+random_forest  {'max_depth': None, 'min_samples_leaf': 20} 0.073       0.140
+random_forest  {'max_depth': None, 'min_samples_leaf': 50} 0.115       0.133
+Best mean precision@8 (any setting): 0.146; band 1/k = 0.125
+SELECTED: logistic {'C': 0.1} mean precision@8 0.062, mean AP 0.123  (AP tie-break used)
+  best in family logistic: {'C': 0.1} 0.062 / AP 0.123; fold SD 0.084
+  best in family naive_bayes: {} 0.042 / AP 0.110; fold SD 0.081
+  best in family tree: {'max_depth': 3, 'min_samples_leaf': 20} 0.146 / AP 0.120; fold SD 0.104
+  best in family knn: {'n_neighbors': 61, 'pca': 5} 0.135 / AP 0.138; fold SD 0.135
+  best in family random_forest: {'max_depth': None, 'min_samples_leaf': 50} 0.115 / AP 0.133; fold SD 0.125
+  Reliability (validation folds, selected setting; not calibrated, description only):
+    predicted [0.05,0.10): n=431, mean predicted 0.096, observed 0.114
+    predicted [0.10,0.20): n=517, mean predicted 0.105, observed 0.091
+
+==== C1 tuning B2 h2: folds 2024-11..2025-10 (12 one-month folds, inside window)
+family         params                                 mean_prec@8  mean_AP
+logistic       {'C': 0.01}                            0.094       0.136
+logistic       {'C': 0.1}                             0.094       0.136
+logistic       {'C': 1.0}                             0.094       0.136
+logistic       {'C': 10.0}                            0.094       0.136
+tree           {'max_depth': 2, 'min_samples_leaf': 20} 0.104       0.101
+tree           {'max_depth': 2, 'min_samples_leaf': 50} 0.104       0.101
+tree           {'max_depth': 2, 'min_samples_leaf': 100} 0.104       0.107
+tree           {'max_depth': 3, 'min_samples_leaf': 20} 0.104       0.101
+tree           {'max_depth': 3, 'min_samples_leaf': 50} 0.104       0.101
+tree           {'max_depth': 3, 'min_samples_leaf': 100} 0.135       0.119
+tree           {'max_depth': 4, 'min_samples_leaf': 20} 0.104       0.105
+tree           {'max_depth': 4, 'min_samples_leaf': 50} 0.104       0.106
+tree           {'max_depth': 4, 'min_samples_leaf': 100} 0.135       0.132
+tree           {'max_depth': 6, 'min_samples_leaf': 20} 0.115       0.116
+tree           {'max_depth': 6, 'min_samples_leaf': 50} 0.094       0.115
+tree           {'max_depth': 6, 'min_samples_leaf': 100} 0.104       0.122
+knn            {'n_neighbors': 15, 'pca': None}       0.115       0.135
+knn            {'n_neighbors': 15, 'pca': 5}          0.083       0.102
+knn            {'n_neighbors': 31, 'pca': None}       0.104       0.150
+knn            {'n_neighbors': 31, 'pca': 5}          0.052       0.106
+knn            {'n_neighbors': 61, 'pca': None}       0.125       0.131
+knn            {'n_neighbors': 61, 'pca': 5}          0.104       0.135
+knn            {'n_neighbors': 121, 'pca': None}      0.062       0.114
+knn            {'n_neighbors': 121, 'pca': 5}         0.135       0.138
+naive_bayes    {}                                     0.073       0.124
+random_forest  {'max_depth': 3, 'min_samples_leaf': 20} 0.073       0.113
+random_forest  {'max_depth': 3, 'min_samples_leaf': 50} 0.083       0.132
+random_forest  {'max_depth': 6, 'min_samples_leaf': 20} 0.042       0.117
+random_forest  {'max_depth': 6, 'min_samples_leaf': 50} 0.094       0.139
+random_forest  {'max_depth': None, 'min_samples_leaf': 20} 0.104       0.128
+random_forest  {'max_depth': None, 'min_samples_leaf': 50} 0.115       0.157
+Best mean precision@8 (any setting): 0.135; band 1/k = 0.125
+SELECTED: logistic {'C': 0.1} mean precision@8 0.094, mean AP 0.136  (AP tie-break used)
+  best in family logistic: {'C': 0.1} 0.094 / AP 0.136; fold SD 0.078
+  best in family naive_bayes: {} 0.073 / AP 0.124; fold SD 0.084
+  best in family tree: {'max_depth': 4, 'min_samples_leaf': 100} 0.135 / AP 0.132; fold SD 0.064
+  best in family knn: {'n_neighbors': 121, 'pca': 5} 0.135 / AP 0.138; fold SD 0.113
+  best in family random_forest: {'max_depth': None, 'min_samples_leaf': 50} 0.115 / AP 0.157; fold SD 0.084
+  Reliability (validation folds, selected setting; not calibrated, description only):
+    predicted [0.05,0.10): n=391, mean predicted 0.095, observed 0.113
+    predicted [0.10,0.20): n=557, mean predicted 0.107, observed 0.093
+Item 12 (six folds) B1 h1: selected logistic {'C': 0.1} (mean precision@8 0.125)
+Item 12 (six folds) B2 h1: selected tree {'max_depth': 3, 'min_samples_leaf': 50} (mean precision@8 0.167)
+
+Masking assertions recorded: 16; runtime 511 s; rc=0

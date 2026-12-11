@@ -1,0 +1,89 @@
+== 1. File structure
+rows x cols: (357, 119)
+month columns: 108 2018 January -> 2026 December
+annual columns: 9 2018 Annual -> 2026 Annual
+commodities: 3
+Commodity
+RICE, WELL-MILLED, 1 KG       119
+RICE, REGULAR-MILLED, 1 KG    119
+RICE, SPECIAL, 1 KG           119
+geolocations: 119
+
+== 2. Regular-milled rows by kind
+kind
+province    81
+city        19
+region      18
+national     1
+other dot levels: [np.int64(0), np.int64(2), np.int64(4)]
+national/region labels: ['Philippines', 'NCR - National Capital Region', 'CAR - Cordillera Administrative Region', 'I - Ilocos Region', 'II - Cagayan Valley', 'III - Central Luzon', 'IV-A - CALABARZON', 'MIMAROPA Region', 'V - Bicol Region', 'VI - Western Visayas', 'Negros Island Region (NIR)', 'VII - Central Visayas', 'VIII - Eastern Visayas', 'IX - Zamboanga Peninsula', 'X - Northern Mindanao', 'XI - Davao Region', 'XII - SOCCSKSARGEN', 'XIII - Caraga', 'BARMM - Bangsamoro Autonomous Region in Muslim Mindanao']
+
+== 3. Cell codes
+whole file, month cols: {'numeric': 37236, "'.'": 357, "'..'": 963, 'empty': 0, 'other': 0}
+whole file, annual cols: {'numeric': 2784, "'.'": 357, "'..'": 72, 'empty': 0, 'other': 0}
+RM provinces, month cols: {'numeric': 8453, "'.'": 81, "'..'": 214, 'empty': 0, 'other': 0}
+months where any province has '.': {'2026 December': 81}
+RM provinces '..' by year: {'2018': 24, '2019': 24, '2020': 24, '2021': 24, '2022': 24, '2023': 24, '2024': 24, '2025': 24, '2026': 22}
+
+== 4. Province rows with no value at all: ['Batanes', 'Sulu']
+panel provinces: 79 months: 107 observed province-months: 8453 possible: 8453 missing: 0
+
+== 5. Duplicates and ordering
+duplicate Geolocation x Commodity (whole file): 0
+duplicate province names in RM panel: 0
+months strictly increasing: True
+no missing calendar month in header: True
+RM price range: 29.73 to 61.97 PHP/kg
+
+== 6. Maguindanao rows (any commodity)
+Geolocation
+Maguindanao    3
+Maguindanao RM first/last observed: 2018-01-01 2026-11-01 missing months: 0
+Maguindanao RM missing months list: []
+
+== 7. Gaps and late starts
+late starts: 0 {}
+ends before Nov 2026: {}
+provinces with any interior gap: 0
+gap length distribution (provinces by longest gap): {0: 79}
+Empty DataFrame
+Columns: [first, last, late_start, interior_missing, longest_gap, n_gaps]
+Index: []
+
+== 8. MoM changes
+computable MoM (both months observed): 8374
+observed months whose previous month is missing (no MoM): 0
+exact-zero share (DESCRIPTION, whole file): 0.1112
+
+== 9. Identical-price runs (run = consecutive observed months with the same price)
+whole file (DESCRIPTION) | runs>=2: 609 | distribution: {2: 444, 3: 102, 4: 32, 5: 11, 6: 8, 7: 3, 8: 4, 9: 2, 12: 2, 20: 1} | P95 of runs>=2: 4.600000000000023
+B1 | runs>=2: 540 | distribution: {2: 384, 3: 96, 4: 30, 5: 10, 6: 8, 7: 3, 8: 4, 9: 2, 12: 2, 20: 1} | P95 of runs>=2: 5.0
+   flag cut-off (runs longer than): 5.0
+B2 | runs>=2: 586 | distribution: {2: 424, 3: 101, 4: 31, 5: 10, 6: 8, 7: 3, 8: 4, 9: 2, 12: 2, 20: 1} | P95 of runs>=2: 4.75
+   flag cut-off (runs longer than): 4.75
+B1 cut 5.0 -> flagged runs in full panel: 20 provinces: 13 province-months in flagged runs: 163
+   sensitivity cut 4.0 runs: 31 provinces: 19
+   sensitivity cut 6.0 runs: 12 provinces: 9
+B2 cut 4.75 -> flagged runs in full panel: 31 provinces: 19 province-months in flagged runs: 218
+   sensitivity cut 3.75 runs: 63 provinces: 29
+   sensitivity cut 5.75 runs: 20 provinces: 13
+runs of 6+ months (Chapter 1 descriptive count): 13 provinces; [('Quezon', '2021-09', '2023-04', 20), ('Rizal', '2021-03', '2022-02', 12), ('Tawi-Tawi', '2019-09', '2020-08', 12), ('Mountain Province', '2018-10', '2019-06', 9), ('La Union', '2020-05', '2021-01', 9)]
+
+== 10. Extreme changes (modified z-score, |M| > 3.5, NIST heuristic)
+B1 provinces with MAD = 0 in training window: ['Quezon']
+  thr 3.0 flagged cells in training window: 486
+  thr 3.5 flagged cells in training window: 384
+  thr 5.0 flagged cells in training window: 215
+  Quirino Apr 2026: MoM 35.35%, M = 36.37
+B2 provinces with MAD = 0 in training window: []
+  thr 3.0 flagged cells in training window: 671
+  thr 3.5 flagged cells in training window: 516
+  thr 5.0 flagged cells in training window: 255
+  Quirino Apr 2026: MoM 35.35%, M = 21.96
+largest rises (DESCRIPTION): {(Timestamp('2026-04-01 00:00:00'), 'Quirino'): 35.35, (Timestamp('2023-09-01 00:00:00'), 'Tawi-Tawi'): 28.5, (Timestamp('2024-03-01 00:00:00'), 'Occidental Mindoro'): 26.95, (Timestamp('2023-09-01 00:00:00'), 'Bukidnon'): 25.98, (Timestamp('2023-09-01 00:00:00'), 'Basilan'): 25.06}
+largest falls (DESCRIPTION): {(Timestamp('2023-10-01 00:00:00'), 'Misamis Occidental'): -21.05, (Timestamp('2023-10-01 00:00:00'), 'Bataan'): -18.05, (Timestamp('2023-10-01 00:00:00'), 'Antique'): -16.56}
+Quirino Jan-Aug 2026 prices: {Timestamp('2026-01-01 00:00:00'): 36.63, Timestamp('2026-02-01 00:00:00'): 37.38, Timestamp('2026-03-01 00:00:00'): 37.0, Timestamp('2026-04-01 00:00:00'): 50.08, Timestamp('2026-05-01 00:00:00'): 46.46, Timestamp('2026-06-01 00:00:00'): 45.36, Timestamp('2026-07-01 00:00:00'): 45.73, Timestamp('2026-08-01 00:00:00'): 46.29}
+
+== 11. Share of MoM variance explained by calendar month (eta squared), DESCRIPTION ONLY
+eta^2 (month): 0.399 n = 8453
+eta^2 (province): 0.001

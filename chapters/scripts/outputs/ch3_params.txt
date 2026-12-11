@@ -1,0 +1,58 @@
+== Value format: decimals per value: {2: 8453}
+== Annual vs mean of 12 months (2018-2025): n = 632 max abs diff = 0.010 share within 0.01 = 1.0
+
+== Month share of MoM variance (eta^2)
+whole file (DESCRIPTION ONLY): 0.399
+B1 training window to 2023-10: 0.391
+B2 training window to 2025-10: 0.376
+
+== Identical-price runs (flag when the same price appears in >= L consecutive months)
+B1 training window: runs>=2 = 540, P95 = 5.00, P90 = 4.00
+B2 training window: runs>=2 = 586, P95 = 4.75, P90 = 4.00
+L=4: runs 63, provinces 29, province-months in runs 346, zero MoM inside runs 283, run-ending changes 63
+     within B1 training window: runs 60, province-months 333
+     within B2 training window: runs 61, province-months 337
+L=5: runs 31, provinces 19, province-months in runs 218, zero MoM inside runs 187, run-ending changes 31
+     within B1 training window: runs 30, province-months 213
+     within B2 training window: runs 30, province-months 213
+L=6: runs 20, provinces 13, province-months in runs 163, zero MoM inside runs 143, run-ending changes 20
+     within B1 training window: runs 20, province-months 163
+     within B2 training window: runs 20, province-months 163
+L=5 runs: [('Mountain Province', '2018-01', '2018-06', 6), ('Nueva Ecija', '2018-02', '2018-07', 6), ('Mountain Province', '2018-10', '2019-06', 9), ('Benguet', '2018-12', '2019-04', 5), ('Nueva Ecija', '2018-12', '2019-05', 6), ('La Union', '2019-03', '2019-07', 5), ('Northern Samar', '2019-08', '2020-02', 7), ('Tawi-Tawi', '2019-09', '2020-08', 12), ('Bulacan', '2019-11', '2020-03', 5), ('Leyte', '2019-12', '2020-04', 5), ('Romblon', '2020-04', '2020-09', 6), ('La Union', '2020-05', '2021-01', 9), ('Quezon', '2020-05', '2020-12', 8), ('Negros Occidental', '2020-05', '2020-12', 8), ('Nueva Vizcaya', '2020-07', '2020-11', 5), ('Tawi-Tawi', '2020-09', '2021-01', 5), ('Leyte', '2020-10', '2021-03', 6), ('Quezon', '2021-01', '2021-07', 7), ('Rizal', '2021-03', '2022-02', 12), ('Ifugao', '2021-07', '2021-12', 6), ('Abra', '2021-09', '2022-01', 5), ('Quezon', '2021-09', '2023-04', 20), ('Basilan', '2021-10', '2022-05', 8), ('La Union', '2022-01', '2022-06', 6), ('Abra', '2022-03', '2022-10', 8), ('La Union', '2022-07', '2022-11', 5), ('Basilan', '2022-07', '2022-12', 6), ('Isabela', '2022-09', '2023-01', 5), ('Biliran', '2022-09', '2023-01', 5), ('Abra', '2023-01', '2023-07', 7), ('Ilocos Norte', '2025-08', '2025-12', 5)]
+run-ending changes, L=5 (%): [('Abra', '2022-02', 0.88), ('Abra', '2022-11', -0.86), ('Abra', '2023-08', 0.87), ('Benguet', '2019-05', 1.1), ('Ifugao', '2022-01', -0.43), ('Mountain Province', '2018-07', 1.33), ('Mountain Province', '2019-07', 1.7), ('Ilocos Norte', '2026-01', 3.68), ('La Union', '2019-08', 2.12), ('La Union', '2021-02', -2.72), ('La Union', '2022-07', 0.14), ('La Union', '2022-12', 0.7), ('Isabela', '2023-02', 0.51), ('Nueva Vizcaya', '2020-12', 1.06), ('Bulacan', '2020-04', 1.0), ('Nueva Ecija', '2018-08', 1.06), ('Nueva Ecija', '2019-06', -0.63), ('Quezon', '2021-01', 0.66), ('Quezon', '2021-08', 0.31), ('Quezon', '2023-05', 0.21), ('Rizal', '2022-03', -0.16), ('Romblon', '2020-10', 2.96), ('Negros Occidental', '2021-01', -2.16), ('Biliran', '2023-02', 0.31), ('Leyte', '2020-05', -0.84), ('Leyte', '2021-04', 2.66), ('Northern Samar', '2020-03', -0.17), ('Basilan', '2022-06', 1.67), ('Basilan', '2023-01', 1.63), ('Tawi-Tawi', '2020-09', 3.68), ('Tawi-Tawi', '2021-02', -3.55)]
+
+== Extreme-change flags
+B1 A raw MoM: MAD=0 provinces ['Quezon'] | training MoM cells 5451 | thr 3.0: train 486 (8.9%) | thr 3.5: train 384 (7.0%) | thr 5.0: train 215 (3.9%)
+     Quirino Apr 2026 score: 36.37
+B1 B deviation from month median: MAD=0 provinces [] | training MoM cells 5451 | thr 3.0: train 410 (7.5%) | thr 3.5: train 305 (5.6%) | thr 5.0: train 147 (2.7%)
+     Quirino Apr 2026 score: 23.37
+     B1 version B, five largest |scores| in training window: [('2023-09', 'Bukidnon', 23.6), ('2023-08', 'La Union', 22.0), ('2023-09', 'Quezon', 21.9), ('2023-10', 'Misamis Occidental', 21.5), ('2023-09', 'Misamis Oriental', 20.9)]
+     B1 version B flags by month in training window (top 5): {Timestamp('2023-09-01 00:00:00'): 39, Timestamp('2023-10-01 00:00:00'): 35, Timestamp('2023-08-01 00:00:00'): 18, Timestamp('2018-11-01 00:00:00'): 17, Timestamp('2018-09-01 00:00:00'): 16}
+B2 A raw MoM: MAD=0 provinces [] | training MoM cells 7347 | thr 3.0: train 671 (9.1%) | thr 3.5: train 516 (7.0%) | thr 5.0: train 255 (3.5%)
+     Quirino Apr 2026 score: 21.96
+B2 B deviation from month median: MAD=0 provinces [] | training MoM cells 7347 | thr 3.0: train 533 (7.3%) | thr 3.5: train 406 (5.5%) | thr 5.0: train 178 (2.4%)
+     Quirino Apr 2026 score: 17.30
+     B2 version B, five largest |scores| in training window: [('2024-03', 'Occidental Mindoro', 20.0), ('2023-10', 'Misamis Occidental', 17.9), ('2024-02', 'Misamis Occidental', 17.3), ('2023-09', 'Bukidnon', 16.5), ('2022-01', 'Cebu', 16.2)]
+     B2 version B flags by month in training window (top 5): {Timestamp('2023-09-01 00:00:00'): 36, Timestamp('2023-10-01 00:00:00'): 31, Timestamp('2023-11-01 00:00:00'): 16, Timestamp('2018-09-01 00:00:00'): 15, Timestamp('2023-08-01 00:00:00'): 14}
+
+Quirino month median MoM Apr 2026: 8.61; deviation 26.74
+
+== Maguindanao before/after Sept 2022, deviation from month median, B1 training window
+post months: 13 pre months: 57
+Maguindanao MAD ratio post/pre: 1.01, rank 38 of 79 (1 = largest)
+Maguindanao median shift post-pre: 0.21 pp, rank 51 of 79 by |shift|
+ratio range across provinces: 0.33 to 3.31; median 0.95
+Maguindanao prices Jun 2022-Jan 2023: [39.48, 39.23, 40.11, 39.88, 40.02, 40.02, 40.17, 40.23]
+
+== Reversal check on version B flags (|M| > 3.5); r = -next MoM / this MoM; training windows only
+B1: flags diagnosable inside window (through 2023-09): 270; reversing at r>=0.25/0.5/0.75: {0.25: 62, 0.5: 38, 0.75: 23}
+   B1 largest reversing flags (r >= 0.5): [('2023-09', 'Zamboanga del Norte', 24.98, -15.07), ('2023-09', 'Zamboanga Sibugay', 24.38, -12.75), ('2023-09', 'Lanao del Norte', 22.74, -15.52), ('2023-09', 'Misamis Occidental', 22.01, -21.05), ('2023-09', 'Bataan', 20.86, -18.05)]
+B2: flags diagnosable inside window (through 2025-09): 401; reversing at r>=0.25/0.5/0.75: {0.25: 103, 0.5: 66, 0.75: 43}
+   B2 largest reversing flags (r >= 0.5): [('2023-09', 'Zamboanga del Norte', 24.98, -15.07), ('2023-09', 'Zamboanga Sibugay', 24.38, -12.75), ('2023-09', 'Lanao del Norte', 22.74, -15.52), ('2023-09', 'Misamis Occidental', 22.01, -21.05), ('2023-09', 'Bataan', 20.86, -18.05)]
+Quirino May 2026 MoM (ex-post description): -7.23; r = 0.20
+
+== Trailing run length: equals whole-run length at each run's last month: True
+max trailing length: 20
+L=4: province-months with trailing run >= L: whole panel 157 | B1 window 153 | B2 window 154 ; run-ending changes: whole panel 63 | B1 window 60 | B2 window 61
+L=5: province-months with trailing run >= L: whole panel 94 | B1 window 93 | B2 window 93 ; run-ending changes: whole panel 31 | B1 window 30 | B2 window 30
+L=6: province-months with trailing run >= L: whole panel 63 | B1 window 63 | B2 window 63 ; run-ending changes: whole panel 20 | B1 window 20 | B2 window 20

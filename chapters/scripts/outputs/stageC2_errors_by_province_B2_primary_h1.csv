@@ -1,0 +1,80 @@
+province,positives,listed,caught,false_alarms,missed,cluster,flat_run_province,barmm
+Abra,1,0,0,0,1,0,True,False
+Agusan del Norte,3,0,0,0,3,1,False,False
+Agusan del Sur,0,0,0,0,0,1,False,False
+Aklan,1,0,0,0,1,1,False,False
+Albay,0,0,0,0,0,1,False,False
+Antique,3,3,1,2,2,1,False,False
+Apayao,3,3,1,2,2,1,False,False
+Aurora,2,4,0,4,2,1,False,False
+Basilan,2,0,0,0,2,0,True,True
+Bataan,1,2,1,1,0,1,False,False
+Batangas,1,0,0,0,1,1,False,False
+Benguet,0,0,0,0,0,0,True,False
+Biliran,1,0,0,0,1,2,True,False
+Bohol,0,0,0,0,0,1,False,False
+Bukidnon,2,0,0,0,2,1,False,False
+Bulacan,2,2,2,0,0,1,True,False
+Cagayan,2,10,2,8,0,1,False,False
+Camarines Norte,1,1,1,0,0,1,False,False
+Camarines Sur,3,0,0,0,3,1,False,False
+Camiguin,2,4,0,4,2,2,False,False
+Capiz,1,0,0,0,1,2,False,False
+Catanduanes,2,0,0,0,2,1,False,False
+Cavite,1,0,0,0,1,1,False,False
+Cebu,1,1,0,1,1,2,False,False
+Cotabato (North Cotabato),2,0,0,0,2,1,False,False
+Davao Occidental,2,0,0,0,2,1,False,False
+Davao Oriental,2,0,0,0,2,1,False,False
+Davao de Oro (Compostela Valley),3,1,0,1,3,1,False,False
+Davao del Norte,0,0,0,0,0,2,False,False
+Davao del Sur,1,0,0,0,1,1,False,False
+Dinagat Islands,1,0,0,0,1,2,False,False
+Eastern Samar,1,1,0,1,1,1,False,False
+Guimaras,3,0,0,0,3,2,False,False
+Ifugao,2,0,0,0,2,0,True,False
+Ilocos Norte,1,8,1,7,0,0,False,False
+Ilocos Sur,1,4,0,4,1,1,False,False
+Iloilo,1,0,0,0,1,1,False,False
+Isabela,1,10,1,9,0,1,True,False
+Kalinga,0,0,0,0,0,2,False,False
+La Union,1,0,0,0,1,0,True,False
+Laguna,0,0,0,0,0,2,False,False
+Lanao del Norte,0,3,0,3,0,0,False,False
+Lanao del Sur,2,0,0,0,2,2,False,True
+Leyte,1,0,0,0,1,2,True,False
+Maguindanao,0,0,0,0,0,1,False,True
+Marinduque,1,8,1,7,0,1,False,False
+Masbate,0,0,0,0,0,2,False,False
+Misamis Occidental,0,0,0,0,0,1,False,False
+Misamis Oriental,1,0,0,0,1,2,False,False
+Mountain Province,0,0,0,0,0,2,True,False
+Negros Occidental,2,1,0,1,2,2,True,False
+Negros Oriental,1,0,0,0,1,1,False,False
+Northern Samar,2,2,1,1,1,1,True,False
+Nueva Ecija,3,3,0,3,3,0,True,False
+Nueva Vizcaya,1,3,0,3,1,1,True,False
+Occidental Mindoro,1,5,1,4,0,0,False,False
+Oriental Mindoro,1,0,0,0,1,1,False,False
+Palawan,0,2,0,2,0,1,False,False
+Pampanga,2,1,0,1,2,1,False,False
+Pangasinan,0,3,0,3,0,1,False,False
+Quezon,1,0,0,0,1,0,True,False
+Quirino,1,3,1,2,0,1,False,False
+Rizal,1,3,0,3,1,0,True,False
+Romblon,0,0,0,0,0,2,True,False
+Samar,1,0,0,0,1,1,False,False
+Sarangani,1,0,0,0,1,1,False,False
+Siquijor,0,0,0,0,0,2,False,False
+Sorsogon,0,0,0,0,0,1,False,False
+South Cotabato,2,3,1,2,1,1,False,False
+Southern Leyte,0,0,0,0,0,2,False,False
+Sultan Kudarat,0,0,0,0,0,1,False,False
+Surigao del Norte,1,0,0,0,1,1,False,False
+Surigao del Sur,3,0,0,0,3,1,False,False
+Tarlac,4,1,1,0,3,1,False,False
+Tawi-Tawi,1,0,0,0,1,0,True,True
+Zambales,1,1,0,1,1,2,False,False
+Zamboanga Sibugay,3,0,0,0,3,1,False,False
+Zamboanga del Norte,0,0,0,0,0,1,False,False
+Zamboanga del Sur,1,0,0,0,1,1,False,False

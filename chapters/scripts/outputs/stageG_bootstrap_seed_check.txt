@@ -1,0 +1,7 @@
+Bootstrap seed check (diagnostic; 50 seeds; horizon 1, k = 8; saved monthly rows)
+B1 vs same_as_last_month: seed 20261210 [-0.031, +0.146]; lower end -0.052 to -0.031; upper end +0.135 to +0.156; excludes 0 in 0 of 50 seeds
+B1 vs seasonal_naive: seed 20261210 [+0.083, +0.250]; lower end +0.073 to +0.094; upper end +0.250 to +0.250; excludes 0 in 50 of 50 seeds
+B1 vs no_spike: seed 20261210 [+0.052, +0.271]; lower end +0.052 to +0.062; upper end +0.260 to +0.271; excludes 0 in 50 of 50 seeds
+B2 vs same_as_last_month: seed 20261210 [+0.021, +0.135]; lower end +0.021 to +0.021; upper end +0.125 to +0.135; excludes 0 in 50 of 50 seeds
+B2 vs seasonal_naive: seed 20261210 [+0.010, +0.167]; lower end +0.000 to +0.010; upper end +0.156 to +0.167; excludes 0 in 38 of 50 seeds
+B2 vs no_spike: seed 20261210 [-0.073, +0.125]; lower end -0.094 to -0.073; upper end +0.115 to +0.125; excludes 0 in 0 of 50 seeds

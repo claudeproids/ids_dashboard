@@ -1,0 +1,60 @@
+==== Months lost and tied against each baseline (from stageC2_months_*.csv)
+B1 h1 vs same_as_last_month: lost 3 ['2024-01', '2024-06', '2024-09']
+B1 h1 vs seasonal_naive: lost 1 ['2024-09']
+B1 h1 vs no_spike: lost 1 ['2024-09']
+B1 h1: monthly precision min 0.000, max 0.500; hits per month (x8): [2, 1, 1, 3, 4, 4, 1, 2, 1, 0, 3, 2]
+B1 h2 vs same_as_last_month: lost 1 ['2024-09']
+B1 h2 vs seasonal_naive: lost 1 ['2024-09']
+B1 h2 vs no_spike: lost 2 ['2024-09', '2024-10']
+B1 h2: monthly precision min 0.000, max 0.375; hits per month (x8): [2, 2, 1, 3, 3, 3, 2, 2, 1, 0, 1, 3]
+B2 h1 vs same_as_last_month: lost 0 []
+B2 h1 vs seasonal_naive: lost 2 ['2026-08', '2026-09']
+B2 h1 vs no_spike: lost 4 ['2026-01', '2026-02', '2026-06', '2026-08']
+B2 h1: monthly precision min 0.000, max 0.375; hits per month (x8): [1, 0, 1, 1, 2, 3, 1, 1, 1, 1, 3, 1]
+B2 h2 vs same_as_last_month: lost 3 ['2026-01', '2026-06', '2026-09']
+B2 h2 vs seasonal_naive: lost 2 ['2026-08', '2026-09']
+B2 h2 vs no_spike: lost 5 ['2026-01', '2026-02', '2026-06', '2026-08', '2026-09']
+B2 h2: monthly precision min 0.000, max 0.250; hits per month (x8): [2, 0, 1, 1, 2, 2, 1, 2, 1, 0, 2, 1]
+
+==== k curve at selected k (from stageC2_kcurve_*.csv): model / last-month / seasonal / random
+B1 h1: k=8: 0.250/0.198/0.083/0.083; k=12: 0.285/0.215/0.146/0.160; k=16: 0.318/0.255/0.219/0.214; k=20: 0.342/0.275/0.246/0.271; k=24: 0.389/0.330/0.302/0.330; k=28: 0.455/0.351/0.360/0.369; k=34: 0.512/0.426/0.453/0.431; k=37: 0.541/0.464/0.468/0.464
+   smallest margin over best baseline across k: +0.037 at k=9
+B1 h2: k=8: 0.240/0.094/0.083/0.083; k=12: 0.264/0.118/0.146/0.160; k=16: 0.292/0.203/0.219/0.214; k=20: 0.333/0.283/0.246/0.271; k=24: 0.396/0.333/0.302/0.330; k=28: 0.449/0.375/0.357/0.366; k=34: 0.473/0.434/0.453/0.431; k=37: 0.502/0.480/0.468/0.464
+   smallest margin over best baseline across k: +0.020 at k=34
+B2 h1: k=8: 0.167/0.094/0.083/0.146; k=12: 0.285/0.118/0.167/0.167; k=16: 0.354/0.167/0.214/0.214; k=20: 0.383/0.237/0.250/0.267; k=24: 0.420/0.309/0.302/0.344; k=28: 0.464/0.357/0.342/0.375; k=34: 0.510/0.419/0.424/0.441; k=37: 0.559/0.459/0.468/0.477
+   smallest margin over best baseline across k: +0.021 at k=8
+B2 h2: k=8: 0.156/0.104/0.083/0.146; k=12: 0.271/0.139/0.167/0.167; k=16: 0.349/0.188/0.214/0.214; k=20: 0.396/0.242/0.250/0.267; k=24: 0.455/0.292/0.302/0.344; k=28: 0.485/0.324/0.342/0.375; k=34: 0.527/0.395/0.424/0.439; k=37: 0.563/0.437/0.468/0.477
+   smallest margin over best baseline across k: +0.010 at k=8
+
+==== Errors by province (from stageC2_errors_by_province_*.csv)
+B1: positives 96, caught 24, listed 96; provinces listed at least once 23; positive at least once 55; positive but never caught 39
+   most-listed: Benguet listed 10, caught 1; Iloilo listed 10, caught 1; Capiz listed 8, caught 4; Northern Samar listed 7, caught 1; Quezon listed 7, caught 3; Bataan listed 6, caught 2
+   long flat-run provinces (18): Abra, Basilan, Benguet, Biliran, Bulacan, Ifugao, Isabela, La Union, Leyte, Mountain Province, Negros Occidental, Northern Samar, Nueva Ecija, Nueva Vizcaya, Quezon, Rizal, Romblon, Tawi-Tawi
+   cluster 0: Basilan, Nueva Ecija, Pangasinan, Tawi-Tawi
+   cluster 1: Apayao, Biliran, Camiguin, Cebu, Davao del Norte, Dinagat Islands, Guimaras, Kalinga ...
+   cluster 2: Agusan del Norte, Agusan del Sur, Aklan, Albay, Antique, Aurora, Bataan, Bohol ...
+   cluster 3: Abra, Batangas, Benguet, Capiz, Ifugao, Ilocos Norte, Isabela, La Union ...
+B2: positives 96, caught 16, listed 96; provinces listed at least once 29; positive at least once 59; positive but never caught 45
+   most-listed: Cagayan listed 10, caught 2; Isabela listed 10, caught 1; Ilocos Norte listed 8, caught 1; Marinduque listed 8, caught 1; Occidental Mindoro listed 5, caught 1; Ilocos Sur listed 4, caught 0
+   long flat-run provinces (18): Abra, Basilan, Benguet, Biliran, Bulacan, Ifugao, Isabela, La Union, Leyte, Mountain Province, Negros Occidental, Northern Samar, Nueva Ecija, Nueva Vizcaya, Quezon, Rizal, Romblon, Tawi-Tawi
+   cluster 0: Abra, Basilan, Benguet, Ifugao, Ilocos Norte, La Union, Lanao del Norte, Nueva Ecija ...
+   cluster 1: Agusan del Norte, Agusan del Sur, Aklan, Albay, Antique, Apayao, Aurora, Bataan ...
+   cluster 2: Biliran, Camiguin, Capiz, Cebu, Davao del Norte, Dinagat Islands, Guimaras, Kalinga ...
+Both blocks: most missed Guimaras 7 of 7; Agusan del Norte 5 of 6; Aurora 5 of 5; Catanduanes 5 of 5; Antique 4 of 7; Apayao 4 of 5
+
+==== RQ2 description (whole file, Feb 2018 .. Nov 2026; description only, computed after scoring)
+broad-rise months (a=3.17%, b=0.225), whole file: 13: ['2018-08', '2018-09', '2020-04', '2023-08', '2023-09', '2023-11', '2023-12', '2024-01', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04']
+median provincial MoM by year (mean / min / max of monthly medians, %):
+      mean   min   max
+2018  0.50 -2.14  3.05
+2019 -0.71 -1.09 -0.32
+2020 -0.04 -1.00  1.50
+2021 -0.03 -0.21  0.13
+2022  0.17  0.00  0.37
+2023  1.62 -4.10  9.29
+2024 -0.01 -1.81  2.68
+2025 -1.21 -3.14  2.54
+2026  1.77 -1.97  8.61
+top-8 overlap between consecutive months (whole file): mean 1.14 of 8; share of months with 0 overlap 0.23
+provinces most often in the monthly top 8 (whole file): Antique 23; Guimaras 22; Tawi-Tawi 19; Samar 19; Iloilo 17; Northern Samar 17
+provinces never in the top 8: 0

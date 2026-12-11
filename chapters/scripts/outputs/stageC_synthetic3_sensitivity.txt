@@ -1,0 +1,121 @@
+Stage C sens on SYNTHETIC panel (no real data); shape (107, 79)
+
+==== C3 sensitivity list, B1, h1, k=8, selected logistic {'C': 0.1} (fixed; not re-tuned except item 12)
+  PRIMARY (reference)                                        model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 5/12
+  item 3 absolute t=2.64% (list size k=8): model 0.083 | last-month 0.052 | seasonal 0.062 | random 0.094 | mean positive share 0.081; months with no positive 3; mean AP (months with positives) 0.190
+  item 3 absolute t=1.34% (list size k=16): model 0.240 | last-month 0.198 | seasonal 0.214 | random 0.214 | mean positive share 0.227; months with no positive 2; mean AP (months with positives) 0.316
+  item 3 absolute t=0.67% (list size k=24): model 0.344 | last-month 0.323 | seasonal 0.347 | random 0.340 | mean positive share 0.323; months with no positive 1; mean AP (months with positives) 0.385
+  item 4 tie rule 'include'                                  model 0.073 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 5/12
+  item 4 tie rule 'exclude'                                  model 0.073 | last-month 0.073 | seasonal 0.083 | random 0.052 | months won vs last-month 3/12
+  item 4 label seed 20261211                                 model 0.094 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 4/12
+  item 4 label seed 20261212                                 model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 5/12
+  item 4 label seed 20261213                                 model 0.115 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 6/12
+  item 4 label seed 20261214                                 model 0.094 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 6/12
+  item 4 label seed 20261215                                 model 0.104 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 6/12
+  item 4 expected-value precision (evaluation only)          model 0.080 | last-month 0.083 | seasonal 0.094 | random 0.083
+  item 5 log-change features                                 model 0.094 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 6/12
+  item 6 excluding Maguindanao (k=8, 78 provinces)           model 0.094 | last-month 0.094 | seasonal 0.094 | random 0.115 | months won vs last-month 6/12
+  item 7 trailing-run L=4 excluded                           model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.073 | months won vs last-month 5/12
+      (block province-months excluded: 3)
+  item 7 trailing-run L=5 excluded                           model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 5/12
+      (block province-months excluded: 0)
+  item 7 trailing-run L=6 excluded                           model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 5/12
+      (block province-months excluded: 0)
+  item 7 EX-POST whole-run L=4 excluded                      model 0.073 | last-month 0.094 | seasonal 0.094 | random 0.083 | months won vs last-month 4/12
+      (block province-months excluded: 11)
+  item 7 EX-POST whole-run L=5 excluded                      model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 5/12
+      (block province-months excluded: 0)
+  item 7 EX-POST whole-run L=6 excluded                      model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 5/12
+      (block province-months excluded: 0)
+  item 8 month-median extreme |M|>3.5 excluded               model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 5/12
+      (block province-months excluded: 0)
+  item 8 month-median extreme |M|>3.0 excluded               model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.104 | months won vs last-month 5/12
+      (block province-months excluded: 2)
+  item 8 month-median extreme |M|>5.0 excluded               model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 5/12
+      (block province-months excluded: 0)
+  item 8 raw-change extreme |M|>3.5 excluded                 model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.073 | months won vs last-month 5/12
+      (block province-months excluded: 8)
+  item 10 regime flags shifted one month later               model 0.094 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 6/12
+  item 10 regime flags all dropped                           model 0.094 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 6/12
+  item 10 R6 (EO 118) included                               model 0.083 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 5/12
+  item 11 extreme-flag parameters per rolling origin         model 0.094 | last-month 0.083 | seasonal 0.094 | random 0.083 | months won vs last-month 6/12
+  item 12 six folds: same selection (logistic {'C': 0.1}); results identical to primary
+
+==== C3 sensitivity list, B2, h1, k=8, selected logistic {'C': 0.1} (fixed; not re-tuned except item 12)
+  PRIMARY (reference)                                        model 0.156 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 4/12
+  item 3 absolute t=2.64% (list size k=8): model 0.094 | last-month 0.083 | seasonal 0.094 | random 0.073 | mean positive share 0.103; months with no positive 3; mean AP (months with positives) 0.187
+  item 3 absolute t=1.34% (list size k=16): model 0.250 | last-month 0.224 | seasonal 0.266 | random 0.224 | mean positive share 0.259; months with no positive 2; mean AP (months with positives) 0.344
+  item 3 absolute t=0.67% (list size k=24): model 0.365 | last-month 0.365 | seasonal 0.316 | random 0.316 | mean positive share 0.351; months with no positive 2; mean AP (months with positives) 0.449
+  item 4 tie rule 'include'                                  model 0.115 | last-month 0.104 | seasonal 0.135 | random 0.104 | months won vs last-month 1/12
+  item 4 tie rule 'exclude'                                  model 0.083 | last-month 0.062 | seasonal 0.094 | random 0.052 | months won vs last-month 2/12
+  item 4 label seed 20261211                                 model 0.167 | last-month 0.083 | seasonal 0.135 | random 0.094 | months won vs last-month 6/12
+  item 4 label seed 20261212                                 model 0.167 | last-month 0.094 | seasonal 0.104 | random 0.083 | months won vs last-month 5/12
+  item 4 label seed 20261213                                 model 0.146 | last-month 0.073 | seasonal 0.115 | random 0.094 | months won vs last-month 5/12
+  item 4 label seed 20261214                                 model 0.135 | last-month 0.083 | seasonal 0.115 | random 0.094 | months won vs last-month 5/12
+  item 4 label seed 20261215                                 model 0.156 | last-month 0.073 | seasonal 0.135 | random 0.094 | months won vs last-month 6/12
+  item 4 expected-value precision (evaluation only)          model 0.148 | last-month 0.086 | seasonal 0.122 | random 0.091
+  item 5 log-change features                                 model 0.156 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 4/12
+  item 6 excluding Maguindanao (k=8, 78 provinces)           model 0.146 | last-month 0.104 | seasonal 0.135 | random 0.083 | months won vs last-month 3/12
+  item 7 trailing-run L=4 excluded                           model 0.146 | last-month 0.094 | seasonal 0.104 | random 0.094 | months won vs last-month 4/12
+      (block province-months excluded: 5)
+  item 7 trailing-run L=5 excluded                           model 0.156 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 4/12
+      (block province-months excluded: 0)
+  item 7 trailing-run L=6 excluded                           model 0.156 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 4/12
+      (block province-months excluded: 0)
+  item 7 EX-POST whole-run L=4 excluded                      model 0.167 | last-month 0.094 | seasonal 0.125 | random 0.083 | months won vs last-month 5/12
+      (block province-months excluded: 6)
+  item 7 EX-POST whole-run L=5 excluded                      model 0.156 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 4/12
+      (block province-months excluded: 0)
+  item 7 EX-POST whole-run L=6 excluded                      model 0.156 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 4/12
+      (block province-months excluded: 0)
+  item 8 month-median extreme |M|>3.5 excluded               model 0.146 | last-month 0.083 | seasonal 0.125 | random 0.094 | months won vs last-month 5/12
+      (block province-months excluded: 0)
+  item 8 month-median extreme |M|>3.0 excluded               model 0.146 | last-month 0.094 | seasonal 0.125 | random 0.083 | months won vs last-month 4/12
+      (block province-months excluded: 3)
+  item 8 month-median extreme |M|>5.0 excluded               model 0.156 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 4/12
+      (block province-months excluded: 0)
+  item 8 raw-change extreme |M|>3.5 excluded                 model 0.156 | last-month 0.104 | seasonal 0.115 | random 0.083 | months won vs last-month 4/12
+      (block province-months excluded: 7)
+  item 9 EX-POST excluding Quirino April 2026                model 0.156 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 4/12
+  item 10 regime flags shifted one month later               model 0.135 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 2/12
+  item 10 regime flags all dropped                           model 0.156 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 4/12
+  item 10 R6 (EO 118) included                               model 0.156 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 4/12
+  item 11 extreme-flag parameters per rolling origin         model 0.146 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 3/12
+  item 12 six folds -> tree {'max_depth': 3, 'min_samples_leaf': 50} model 0.125 | last-month 0.104 | seasonal 0.125 | random 0.073 | months won vs last-month 5/12
+
+  item 13: B2-window k_max = 32 -> see the k curve restricted to k = 8..32 (stageC2_kcurve_B2_h1.csv)
+  item 13 B2 k curve 8..32: model above last-month at 14 of 25; mean precision 0.258
+  item 13 B2 split with a=3.12%, b=0.238 -> broad-rise months 1: model 0.375, last-month 0.250
+  item 13 B2 split with a=3.12%, b=0.238 -> calm months 11: model 0.136, last-month 0.091
+
+---- Task 2 (item13_B2window; a=3.12%, b=0.238) B2 h1
+  persistence       : hits 0, misses 1, false alarms 2, correct calm 9
+  never             : hits 0, misses 1, false alarms 0, correct calm 11
+  lr_alarm_baserate : hits 0, misses 1, false alarms 5, correct calm 6
+  lr_alarm_05       : hits 0, misses 1, false alarms 0, correct calm 11
+    tau  share_at_target  actual  persistence  never  lr_prob  lr_alarm_baserate  lr_alarm_05  train_events  train_months
+2025-12            0.000       0            1      0    0.042                  0            0             6            93
+2026-01            0.000       0            0      0    0.021                  0            0             6            94
+2026-02            0.013       0            0      0    0.084                  1            0             6            95
+2026-03            0.000       0            0      0    0.080                  1            0             6            96
+2026-04            0.063       0            0      0    0.037                  0            0             6            97
+2026-05            0.000       0            0      0    0.070                  1            0             6            98
+2026-06            0.190       0            0      0    0.056                  0            0             6            99
+2026-07            0.013       0            0      0    0.051                  0            0             6           100
+2026-08            0.127       0            0      0    0.076                  1            0             6           101
+2026-09            0.329       1            0      0    0.053                  0            0             6           102
+2026-10            0.025       0            1      0    0.049                  0            0             7           103
+2026-11            0.000       0            0      0    0.106                  1            0             7           104
+
+  Task 2 multiplier grid (B1-window a, b from stageB_params.txt; counts only):
+   ma=0.5, mb=0.5 (a=1.69%, b=0.254): B1: events 3, persistence hits 0, false alarms 4; B2: events 4, persistence hits 2, false alarms 3
+   ma=0.5, mb=1.0 (a=1.69%, b=0.341): B1: events 3, persistence hits 0, false alarms 4; B2: events 3, persistence hits 1, false alarms 3
+   ma=0.5, mb=2.0 (a=1.69%, b=0.515): B1: events 0, persistence hits 0, false alarms 1; B2: events 1, persistence hits 0, false alarms 2
+   ma=1.0, mb=0.5 (a=3.17%, b=0.153): B1: events 1, persistence hits 0, false alarms 2; B2: events 2, persistence hits 0, false alarms 3
+   ma=1.0, mb=1.0 (a=3.17%, b=0.225): B1: events 0, persistence hits 0, false alarms 1; B2: events 1, persistence hits 0, false alarms 2
+   ma=1.0, mb=2.0 (a=3.17%, b=0.37): B1: events 0, persistence hits 0, false alarms 0; B2: events 0, persistence hits 0, false alarms 0
+   ma=2.0, mb=0.5 (a=6.12%, b=0.081): B1: events 0, persistence hits 0, false alarms 0; B2: events 0, persistence hits 0, false alarms 0
+   ma=2.0, mb=1.0 (a=6.12%, b=0.132): B1: events 0, persistence hits 0, false alarms 0; B2: events 0, persistence hits 0, false alarms 0
+   ma=2.0, mb=2.0 (a=6.12%, b=0.234): B1: events 0, persistence hits 0, false alarms 0; B2: events 0, persistence hits 0, false alarms 0
+
+Masking assertions recorded: 14; runtime 14 s; rc=0

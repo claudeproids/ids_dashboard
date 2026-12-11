@@ -1,0 +1,40 @@
+| # | Number | As written | Script output | Match | In 08 | In 09 |
+|---|---|---|---|---|---|---|
+| 1 | Data rows x columns | 357 x 119 | 357 x 119 | Match | yes | yes |
+| 2 | Month / annual columns | 108 / 9 | 108 / 9 | Match | yes | no |
+| 3 | RM provinces / cities / regions / national | 81/19/18/1 | 81/19/18/1 | Match | yes | no |
+| 4 | Whole-file '.' cells (months+annual) | 714 | 714 | Match | yes | yes |
+| 5 | Whole-file '..' cells | 1,035 | 1,035 | Match | yes | yes |
+| 6 | Province '.' / '..' cells | 81 / 214 | 81 / 214 | Match | yes | no |
+| 7 | Provinces with no value | Batanes, Sulu | Batanes, Sulu | Match | yes | yes |
+| 8 | Panel provinces x months | 79 x 107 | 79 x 107 | Match | yes | yes |
+| 9 | Observed province-months | 8,453 | 8,453 | Match | yes | yes |
+| 10 | MoM changes | 8,374 | 8,374 | Match | yes | yes |
+| 11 | Exact-zero share | 11.1% | 0.1112 | Match | yes | no |
+| 12 | Runs of 2+ months (whole file) | 609 | 609 | Match | yes | no |
+| 13 | Provinces with a run of 6+ | 13 | 13 | Match | yes | no |
+| 14 | Price range | 29.73 to 61.97 | 29.73 to 61.97 | Match | yes | no |
+| 15 | Annual = mean of months (province-years; max diff) | 632; 0.01 | n = 632 max abs diff = 0.010 | Match | yes | yes |
+| 16 | Eta^2 month whole / B1 / B2 | 0.399 / 0.391 / 0.376 | 0.399 / 0.391 / 0.376 | Match | yes | yes |
+| 17 | Run P95 B1 / B2 | 5.00 / 4.75 | 5.00 / 4.75 | Match | yes | yes |
+| 18 | Whole runs L>=5: runs/provinces/months/zeros | 31/19/218/187 | 31/19/218/187 | Match | yes | yes |
+| 19 | Whole runs L>=4 / L>=6 province-months | 346 / 163 | 346 / 163 | Match | yes | yes |
+| 20 | Whole runs in windows (L>=5) | 30 runs, 213 | within B1 training window: runs 30, province-months 213 | Match | yes | yes |
+| 21 | Trailing L=5 whole / B1 / B2 (months; run-ending) | 94/93/93; 31/30/30 | L=5: province-months with trailing run >= L: whole panel 94 | B1 window 93 | B2 window 93 ; run-ending changes: whole panel 31 | B1 window 30 | B2 window 30 | Match | yes | yes |
+| 22 | Trailing L=4 / L=6 (months; run-ending) | 157, 63 / 63, 20 | 157, 63 / 63, 20 | Match | yes | yes |
+| 23 | Trailing = whole-run length at run end | True | True | Match | yes | yes |
+| 24 | Largest |run-ending change| (L>=5) | 3.68 | 3.68 | Match | yes | yes |
+| 25 | Flags B1 dev version 3.0/3.5/5.0 | 410/305/147 | 410/305/147 | Match | yes | yes |
+| 26 | Flags B2 dev version 3.0/3.5/5.0 | 533/406/178 | 533/406/178 | Match | yes | yes |
+| 27 | Flags raw version B1 / B2 at 3.5 | 384 / 516 | 384 / 516 | Match | yes | yes |
+| 28 | Training MoM cells B1 / B2 | 5,451 / 7,347 | 5451 / 7347 | Match | yes | yes |
+| 29 | B1 flags Aug/Sep/Oct 2023 | 18/39/35 | 18/39/35 | Match | yes | yes |
+| 30 | Reversal B1: diagnosable; r>=.25/.5/.75 | 270; 62/38/23 | B1: flags diagnosable inside window (through 2023-09): 270; reversing at r>=0.25/0.5/0.75: {0.25: 62, 0.5: 38, 0.75: 23} | Match | yes | yes |
+| 31 | Reversal B2: diagnosable; r>=.25/.5/.75 | 401; 103/66/43 | B2: flags diagnosable inside window (through 2025-09): 401; reversing at r>=0.25/0.5/0.75: {0.25: 103, 0.5: 66, 0.75: 43} | Match | yes | yes |
+| 32 | Quirino Apr 2026 MoM; month median; deviation | 35.35; 8.61; 26.74 | 35.35; Quirino month median MoM Apr 2026: 8.61; deviation 26.74 | Match | yes | yes |
+| 33 | Quirino score B2 params (dev version) | 17.30 | 17.30 | Match | yes | yes |
+| 34 | Quirino May 2026 MoM; r | -7.23; 0.20 | Quirino May 2026 MoM (ex-post description): -7.23; r = 0.20 | Match | yes | yes |
+| 35 | Maguindanao ratio; rank; range; median | 1.01; 38; 0.33-3.31; 0.95 | MAD ratio post/pre: 1.01, rank 38 of 79 | 0.33 to 3.31; median 0.95 | Match | yes | yes |
+| 36 | Maguindanao median shift; rank | 0.21; 51 | median shift post-pre: 0.21 pp, rank 51 | Match | yes | no |
+| 37 | Values with exactly 2 decimals | 8,453 | 8453 | Match | yes | no |
+| 38 | XLSX vs CSV province cells identical | (new, Stage A) | regular-milled province rows: cells compared 9477, identical 9477, different 0 | n/a | - | - |

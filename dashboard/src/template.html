@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Saved results of a frozen research study on ranking Philippine provinces by risk of the largest next-month rice price rises. Nonbinding decision support; not an allocation rule.">
+<title>__TITLE__ · Dashboard</title>
+<script>
+/* Theme before first paint: saved choice, else the system preference. */
+(function () {
+  var t = null;
+  try { t = localStorage.getItem("rice-dash-theme"); } catch (e) {}
+  if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  document.documentElement.setAttribute("data-theme", t);
+})();
+</script>
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="app">
+  <nav class="rail" aria-label="Dashboard sections">
+    <div class="brand" aria-hidden="true"><span class="brand-mark"></span></div>
+    <ul id="nav"></ul>
+  </nav>
+  <div class="shell">
+    <header class="topbar">
+      <div class="topbar-text">
+        <p class="eyebrow">Research dashboard · saved results only</p>
+        <p class="paper-title" id="paperTitle"></p>
+      </div>
+      <div class="topbar-actions">
+        <span class="chip chip-ink" id="chipData"></span>
+        <button type="button" class="theme-toggle" id="themeToggle">
+          <span class="tt-icon" aria-hidden="true"></span><span class="tt-label"></span>
+        </button>
+      </div>
+    </header>
+    <p class="role-line" role="note"><strong>Role:</strong> <span id="roleLine"></span></p>
+    <main id="main" tabindex="-1"></main>
+    <footer class="foot">
+      <p id="footAttr"></p>
+      <p>Static page built by <code>dashboard/build_dashboard.py</code> from frozen project files. It fits no model, issues no new list and changes no setting. See <a href="#about">Method &amp; sources</a> for every file and its SHA-256.</p>
+    </footer>
+  </div>
+</div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+/*__JS__*/
+</script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+{
+ "B1_h1": {
+  "family": "logistic",
+  "params": {
+   "C": 0.01
+  },
+  "val_prec": 0.16666666666666666,
+  "val_ap": 0.1987698795976176,
+  "family_best": {
+   "logistic": {
+    "params": {
+     "C": 0.01
+    },
+    "mean_prec": 0.16666666666666666,
+    "mean_ap": 0.1987698795976176
+   },
+   "naive_bayes": {
+    "params": {},
+    "mean_prec": 0.09375,
+    "mean_ap": 0.17582845411324957
+   },
+   "tree": {
+    "params": {
+     "max_depth": 2,
+     "min_samples_leaf": 20
+    },
+    "mean_prec": 0.19791666666666666,
+    "mean_ap": 0.14546374268436515
+   },
+   "knn": {
+    "params": {
+     "n_neighbors": 31,
+     "pca": null
+    },
+    "mean_prec": 0.17708333333333334,
+    "mean_ap": 0.16926773871510048
+   },
+   "random_forest": {
+    "params": {
+     "max_depth": 6,
+     "min_samples_leaf": 50
+    },
+    "mean_prec": 0.16666666666666666,
+    "mean_ap": 0.19947766127259658
+   }
+  },
+  "fold_prec": [
+   0.25,
+   0.125,
+   0.0,
+   0.5,
+   0.0,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.375,
+   0.0,
+   0.25
+  ]
+ },
+ "B1_h2": {
+  "family": "logistic",
+  "params": {
+   "C": 0.01
+  },
+  "val_prec": 0.15625,
+  "val_ap": 0.2018420731885949,
+  "family_best": {
+   "logistic": {
+    "params": {
+     "C": 0.01
+    },
+    "mean_prec": 0.15625,
+    "mean_ap": 0.2018420731885949
+   },
+   "naive_bayes": {
+    "params": {},
+    "mean_prec": 0.10416666666666667,
+    "mean_ap": 0.15897550237083125
+   },
+   "tree": {
+    "params": {
+     "max_depth": 6,
+     "min_samples_leaf": 50
+    },
+    "mean_prec": 0.21875,
+    "mean_ap": 0.17692539887459843
+   },
+   "knn": {
+    "params": {
+     "n_neighbors": 121,
+     "pca": 5
+    },
+    "mean_prec": 0.16666666666666666,
+    "mean_ap": 0.158297699121327
+   },
+   "random_forest": {
+    "params": {
+     "max_depth": 6,
+     "min_samples_leaf": 50
+    },
+    "mean_prec": 0.15625,
+    "mean_ap": 0.1997389041920091
+   }
+  },
+  "fold_prec": [
+   0.25,
+   0.0,
+   0.0,
+   0.625,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.125,
+   0.0,
+   0.25
+  ]
+ },
+ "B2_h1": {
+  "family": "logistic",
+  "params": {
+   "C": 0.01
+  },
+  "val_prec": 0.15625,
+  "val_ap": 0.19565451298018918,
+  "family_best": {
+   "logistic": {
+    "params": {
+     "C": 0.01
+    },
+    "mean_prec": 0.15625,
+    "mean_ap": 0.19565451298018918
+   },
+   "naive_bayes": {
+    "params": {},
+    "mean_prec": 0.19791666666666666,
+    "mean_ap": 0.1901504396746878
+   },
+   "tree": {
+    "params": {
+     "max_depth": 6,
+     "min_samples_leaf": 50
+    },
+    "mean_prec": 0.15625,
+    "mean_ap": 0.15867399766172705
+   },
+   "knn": {
+    "params": {
+     "n_neighbors": 15,
+     "pca": null
+    },
+    "mean_prec": 0.16666666666666666,
+    "mean_ap": 0.15018618844088186
+   },
+   "random_forest": {
+    "params": {
+     "max_depth": 3,
+     "min_samples_leaf": 50
+    },
+    "mean_prec": 0.1875,
+    "mean_ap": 0.20013313643607997
+   }
+  },
+  "fold_prec": [
+   0.25,
+   0.0,
+   0.375,
+   0.125,
+   0.25,
+   0.25,
+   0.125,
+   0.0,
+   0.125,
+   0.25,
+   0.0,
+   0.125
+  ]
+ },
+ "B2_h2": {
+  "family": "logistic",
+  "params": {
+   "C": 10.0
+  },
+  "val_prec": 0.17708333333333334,
+  "val_ap": 0.18722608286944495,
+  "family_best": {
+   "logistic": {
+    "params": {
+     "C": 10.0
+    },
+    "mean_prec": 0.17708333333333334,
+    "mean_ap": 0.18722608286944495
+   },
+   "naive_bayes": {
+    "params": {},
+    "mean_prec": 0.16666666666666666,
+    "mean_ap": 0.18026423100924158
+   },
+   "tree": {
+    "params": {
+     "max_depth": 6,
+     "min_samples_leaf": 20
+    },
+    "mean_prec": 0.14583333333333334,
+    "mean_ap": 0.14791434577740462
+   },
+   "knn": {
+    "params": {
+     "n_neighbors": 121,
+     "pca": 5
+    },
+    "mean_prec": 0.16666666666666666,
+    "mean_ap": 0.16711065768754296
+   },
+   "random_forest": {
+    "params": {
+     "max_depth": null,
+     "min_samples_leaf": 20
+    },
+    "mean_prec": 0.13541666666666666,
+    "mean_ap": 0.18179190015134447
+   }
+  },
+  "fold_prec": [
+   0.375,
+   0.125,
+   0.375,
+   0.125,
+   0.375,
+   0.125,
+   0.25,
+   0.125,
+   0.0,
+   0.125,
+   0.0,
+   0.125
+  ]
+ },
+ "B1_h1_sixfold": {
+  "family": "logistic",
+  "params": {
+   "C": 0.01
+  },
+  "val_prec": 0.16666666666666666
+ },
+ "B2_h1_sixfold": {
+  "family": "logistic",
+  "params": {
+   "C": 0.01
+  },
+  "val_prec": 0.10416666666666667
+ }
+}
