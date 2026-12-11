@@ -533,3 +533,12 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
 }
 .view-month { margin: 8px 0 0; font-size: 18px; font-weight: 600; color: var(--muted); }
 .view-month b { color: var(--ink); font-weight: 800; }
+
+/* v4: "Not met" in the dashboard's own chip language (matches the content-kind chips) */
+.badge.b-notmet { background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 999px; font-weight: 800; padding: 4px 12px; min-height: 28px; gap: 8px; }
+.badge.b-notmet::before { content: ""; width: 8px; height: 8px; border-radius: 50%; border: 0; background: var(--bad); flex-shrink: 0; }
+.stat-yellow .badge.b-notmet { background: #fff; color: #111; border-color: rgba(17,17,17,.25); }
+.stat-yellow .badge.b-notmet::before { background: #B42318; }
+.stat-ink .badge.b-notmet { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
+html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--surface); color: var(--ink); border-color: var(--line-strong); }
+.st-badge { display: block; margin: 8px 0 4px; }

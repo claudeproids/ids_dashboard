@@ -551,6 +551,15 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
 .view-month { margin: 8px 0 0; font-size: 18px; font-weight: 600; color: var(--muted); }
 .view-month b { color: var(--ink); font-weight: 800; }
 
+/* v4: "Not met" in the dashboard's own chip language (matches the content-kind chips) */
+.badge.b-notmet { background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 999px; font-weight: 800; padding: 4px 12px; min-height: 28px; gap: 8px; }
+.badge.b-notmet::before { content: ""; width: 8px; height: 8px; border-radius: 50%; border: 0; background: var(--bad); flex-shrink: 0; }
+.stat-yellow .badge.b-notmet { background: #fff; color: #111; border-color: rgba(17,17,17,.25); }
+.stat-yellow .badge.b-notmet::before { background: #B42318; }
+.stat-ink .badge.b-notmet { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
+html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--surface); color: var(--ink); border-color: var(--line-strong); }
+.st-badge { display: block; margin: 8px 0 4px; }
+
 </style>
 </head>
 <body>
@@ -902,7 +911,7 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--bad-soft);
         "</div>" +
         '<div class="status-grid">' +
           '<div class="st st-ink"><span class="st-k">What this is</span><b>Nonbinding demonstration</b><span>Made once with frozen settings and not evaluated. Not a deployment; it does not allocate rice or authorise a release.</span></div>' +
-          '<div class="st"><span class="st-k">Evaluation finding</span><b>Top-8 criterion not met ' + NOTMET + '</b><span>Not met in B1 or B2; both blocks descriptive only. Read the list with the past-misses panel below it.</span></div>' +
+          '<div class="st"><span class="st-k">Evaluation finding</span><b>Top-8 success criterion</b><span class="st-badge">' + NOTMET + '</span><span>Not met in B1 or B2; both blocks descriptive only. Read the list with the past-misses panel below it.</span></div>' +
           '<div class="st"><span class="st-k">Unverified inputs</span><b>3 open checks</b><span>Duty rate in force on 1 Dec 2026 · policy flags in force · November 2026 revisions.</span></div>' +
           '<div class="st"><span class="st-k">Reading the scores</span><b>An order, not a probability</b><span>Ranks 8 and 9 differ by about 0.0001, so the top-8 cut-off is not meaningful at that level.</span></div>' +
         "</div>" +

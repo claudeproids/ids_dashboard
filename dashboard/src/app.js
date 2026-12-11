@@ -317,7 +317,7 @@
         "</div>" +
         '<div class="status-grid">' +
           '<div class="st st-ink"><span class="st-k">What this is</span><b>Nonbinding demonstration</b><span>Made once with frozen settings and not evaluated. Not a deployment; it does not allocate rice or authorise a release.</span></div>' +
-          '<div class="st"><span class="st-k">Evaluation finding</span><b>Top-8 criterion not met ' + NOTMET + '</b><span>Not met in B1 or B2; both blocks descriptive only. Read the list with the past-misses panel below it.</span></div>' +
+          '<div class="st"><span class="st-k">Evaluation finding</span><b>Top-8 success criterion</b><span class="st-badge">' + NOTMET + '</span><span>Not met in B1 or B2; both blocks descriptive only. Read the list with the past-misses panel below it.</span></div>' +
           '<div class="st"><span class="st-k">Unverified inputs</span><b>3 open checks</b><span>Duty rate in force on 1 Dec 2026 · policy flags in force · November 2026 revisions.</span></div>' +
           '<div class="st"><span class="st-k">Reading the scores</span><b>An order, not a probability</b><span>Ranks 8 and 9 differ by about 0.0001, so the top-8 cut-off is not meaningful at that level.</span></div>' +
         "</div>" +
