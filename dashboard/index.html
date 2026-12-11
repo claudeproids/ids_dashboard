@@ -551,6 +551,7 @@ html[data-theme="dark"] .stat-ink .badge.b-notmet { background: var(--surface); 
 .st-badge { display: block; margin: 8px 0 4px; }
 td .badge.b-status, .meta .badge.b-status { font-size: 12px; min-height: 24px; padding: 2px 10px; gap: 6px; }
 @media (max-width: 640px) { td .badge.b-status { white-space: normal; } td .badge.b-status::before { width: 7px; height: 7px; } }
+.stat-badge { display: block; margin: 4px 0 8px; }
 
 </style>
 </head>
@@ -859,7 +860,7 @@ td .badge.b-status, .meta .badge.b-status { font-size: 12px; min-height: 24px; p
       '<div class="grid g-4">' +
         '<div class="stat stat-yellow"><span class="k">Latest data month</span><span class="v">' + mlong(M.latest_month) + '</span><span class="s">PSA table updated 1 Dec 2026 · file downloaded 9 Dec 2026 · next scheduled update 4 Jan 2027</span></div>' +
         '<div class="stat stat-ink"><span class="k">Forecast (target) month of the demonstration</span><span class="v">' + mlong(M.target_month) + '</span><span class="s">Horizon ' + M.horizon + " month · nonbinding demonstration, not evaluated</span></div>" +
-        '<div class="stat"><span class="k">Top-8 success criterion (BSC2)</span><div class="row"><span class="v">0 <small>of 2 blocks</small></span>' + NOTMET + '</div><span class="s">Not met in B1 or B2. Both blocks are descriptive only (DSC3).</span></div>' +
+        '<div class="stat"><span class="k">Top-8 success criterion (BSC2)</span><span class="v">0 <small>of 2 blocks</small></span><span class="stat-badge">' + NOTMET + '</span><span class="s">Not met in B1 or B2. Both blocks are descriptive only (DSC3).</span></div>' +
         '<div class="stat"><span class="k">List size k</span><span class="v">8 <small>of 79 provinces</small></span><span class="s">' + K_NOTE + "</span></div>" +
       "</div>" +
       '<h2 class="section-title">Observed results <span class="muted small" style="font-weight:500">horizon 1, k = 8, 12 months per block</span></h2>' +
