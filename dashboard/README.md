@@ -12,7 +12,8 @@ The dashboard shows **saved results only**. It follows the data contract in `cha
 |---|---|
 | `dashboard/build_dashboard.py` | Build step (Python 3.9+, standard library only). Reads the saved outputs, checks them, writes `index.html`. |
 | `dashboard/src/template.html`, `styles.css`, `app.js` | Page shell, styles (light and dark themes) and the client-side views. Inlined into `index.html` by the build. |
-| `dashboard/index.html` | The built dashboard. One file, no network access, no external fonts or libraries. |
+| `dashboard/src/fonts/manrope-latin.woff2` | Manrope (latin subset), SIL Open Font License 1.1. Inlined into `index.html` by the build. |
+| `dashboard/index.html` | The built dashboard. One file, no network access; the font is embedded, no external libraries. |
 
 ## Setup and run
 
@@ -64,3 +65,12 @@ All output paths above are under `chapters/scripts/outputs/` unless stated. Ever
 - The errors-by-province table exists only for horizon 1; Task 2 is shown for horizon 1 (primary) only.
 - Province price histories are not shown; the manifest lists only the national row and the latest three monthly changes per province.
 - Re-run the build after any change to the source files; the page does not read files at run time.
+
+## Design system
+
+Version 2 of the layout came from a design pass in Lovable. Only its colour tokens, spacing and type scale were reused. Lovable was given no data files, and none of its code or values are in this build. Every number still comes from the saved outputs through `build_dashboard.py`.
+
+- Type: Manrope. Body text is 16px with a line height of 1.6. Labels are 13 to 14px, and no text is smaller than 12px.
+- Spacing: an 8px scale. Panels have 32px padding (24px on phones), with 24px gaps and a 24px corner radius.
+- Colour: oklch tokens for the light and dark themes. Baselines in charts use both a colour and a dash pattern.
+- Badges: one style throughout, a pill with a dot for each kind (observed, sensitivity, demonstration, data description, not met).

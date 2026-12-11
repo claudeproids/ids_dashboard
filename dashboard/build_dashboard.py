@@ -420,6 +420,9 @@ payload = json.dumps(DATA, ensure_ascii=False, separators=(",", ":")).replace("<
 tpl = open(os.path.join(SRC, "template.html"), encoding="utf-8").read()
 css = open(os.path.join(SRC, "styles.css"), encoding="utf-8").read()
 js = open(os.path.join(SRC, "app.js"), encoding="utf-8").read()
+import base64
+font = os.path.join(SRC, "fonts", "manrope-latin.woff2")   # Manrope, SIL Open Font Licence 1.1 (Google Fonts)
+css = css.replace("__MANROPE_WOFF2__", base64.b64encode(open(font, "rb").read()).decode("ascii"))
 page = (tpl.replace("/*__CSS__*/", css).replace("/*__JS__*/", js).replace("__DATA__", payload)
            .replace("__TITLE__", html.escape(TITLE)))
 with open(DST, "w", encoding="utf-8") as f:
