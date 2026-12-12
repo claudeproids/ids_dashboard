@@ -14,7 +14,7 @@ The folders keep the same relative layout as the research project, so every scri
 ids_dashboard/
 ├── dashboard/                     Static results dashboard
 │   ├── build_dashboard.py         Build step: reads saved outputs, checks them, writes index.html
-│   ├── src/                       template.html, styles.css, app.js (inlined by the build)
+│   ├── src/                       template.html, styles.css, app.js, fonts/ (inlined by the build)
 │   ├── index.html                 Built dashboard (one self-contained file, works offline)
 │   ├── screenshots/               Desktop, tablet and mobile captures, light and dark
 │   └── README.md                  Dashboard views, sources and interactions
@@ -31,10 +31,19 @@ ids_dashboard/
 │   └── 21_stageL_review_report.md       Guardrails the dashboard follows
 ├── submission/build_scripts/      EDA and figure scripts for the ACM submission copy,
 │                                  plus table_eda.json and eda_stats.txt used by the dashboard
-└── data/raw/544b2954-2M4ARN01.csv PSA OpenSTAT table 2M4ARN01 (the study's input data)
+└── data/
+    ├── raw/544b2954-2M4ARN01.csv  PSA OpenSTAT table 2M4ARN01 (the study's input data)
+    └── cleaned/                   Cleaned panel (Chapter 3.2): 79 provinces x 107 months
+        ├── rice_regular_milled_79prov_2018-01_2026-11_cleaned.csv / .xlsx
+        ├── README.md              Cleaning steps, data dictionary, checks against the paper
+        └── scripts/               make_export.py, write_out.py (rebuild from the raw file)
 ```
 
 Files with `synthetic` in their name under `chapters/scripts/outputs/` are pipeline tests on synthetic data. They are not results and the dashboard never reads them.
+
+## Cleaned dataset
+
+`data/cleaned/` holds the study panel after the cleaning steps in Chapter 3.2: 8,453 rows (79 provinces x 107 months, Jan 2018 to Nov 2026), long format, as CSV and XLSX. Prices are as published, with nothing imputed or corrected; runs of identical prices and extreme changes are flagged only. The XLSX adds a data dictionary and a verification sheet; all 20 checks against the paper's counts pass. `flag_whole_run_ge5_expost` looks ahead and is for description only, never a model feature. It is produced by the frozen `rice_pipeline.py`, and rebuilding it from the raw file gives an identical CSV (see `data/cleaned/README.md`).
 
 ## Run the dashboard
 
